@@ -5,7 +5,7 @@ layout: default
 # Education
 
 #### Delft University of Technology
-_Department of Civil Engineering and Geoscience_ \ 
+_Department of Civil Engineering and Geoscience_ \
 _MS in Earth, Climate, and Technology_ 
 
 #### Chungnam National University
