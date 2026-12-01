@@ -5,12 +5,12 @@ layout: default
 # Education
 
 #### Delft University of Technology
-##### _Department of Civil Engineering and Geoscience_
-##### _MS in Earth, Climate, and Technology_
+_Department of Civil Engineering and Geoscience_
+_MS in Earth, Climate, and Technology_
 
 #### Chungnam National University
-##### Department of Oceanography
-##### BS in Marine Environmental Sciences
+_Department of Oceanography_
+_BS in Marine Environmental Sciences_
 
 # Past Research Experience
 
