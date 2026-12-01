@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 # Education
 
 > Delft University of Technology
