@@ -4,13 +4,13 @@ layout: default
 
 # Education
 
-> Delft University of Technology \
-> Department of Civil Engineering and Geoscience \
-> MS in Earth, Climate, and Technology
-> 
-> Chungnam National University \
-> Department of Oceanography \
-> BS in Marine Environmental Sciences
+#### Delft University of Technology
+##### _Department of Civil Engineering and Geoscience_
+##### _MS in Earth, Climate, and Technology_
+
+#### Chungnam National University
+##### Department of Oceanography
+##### BS in Marine Environmental Sciences
 
 # Past Research Experience
 
@@ -19,7 +19,7 @@ layout: default
 # Coursework
 ### Dynamics of Fluids and Solids
 [Link to another page](./DSF.html).
-### Modeling, Uncertainty and data for Engineers
+### Modeling, Uncertainty and Data for Engineers
 [Link to another page](./MUDE.html).
 ### Earth, Climate, and Ethics
 [Link to another page](./ECE.html).
