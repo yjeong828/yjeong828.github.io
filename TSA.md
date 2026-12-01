@@ -6,6 +6,6 @@ It is just a series of numbers in time in the past, but we can predict the futur
 ### What is Time Series Analysis?
 A time series is a discrete time sequence of data from a continuous time of a phenomenon. It can be decomposed as below:
 
-$$Y(t) = tr(t) + s(t) + o(t) + b(t) + \epsilon (t)$$
+> $$Y(t) = tr(t) + s(t) + o(t) + b(t) + \epsilon (t)$$
 
 
