@@ -15,6 +15,7 @@ _BS in Marine Environmental Sciences_
 # Past Research Activity
 #### HYCERG Inc. | Jun 2023 - Jul 2026
 _Topic: Storm surge sensitivity against intensified tropical cyclones_
+
 <img src="./assets/images/0314_MAEMI_WIND.gif" width="48%" alt="First animation">
 <img src="./assets/images/0314_MAEMI_SSH.gif" width="48%" alt="Second animation">
 
