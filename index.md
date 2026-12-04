@@ -15,8 +15,9 @@ _BS in Marine Environmental Sciences_
 # Past Research Activity
 #### HYCERG Inc. | Jun 2023 - Jul 2026
 _Topic: Storm surge sensitivity against intensified tropical cyclones_
-
-![Octocat](./assets/images/0314_MAEMI_WIND.gif) ![Octocat](./assets/images/0314_MAEMI_SSH.gif)
+| | |
+|---|---|
+| ![Octocat](./assets/images/0314_MAEMI_WIND.gif) | ![Octocat](./assets/images/0314_MAEMI_SSH.gif) |
 
 #### Ocean Observation Lab., Seoul National University | Dec 2021 - Feb 2023 
 _Topic: Diapycnal mixing and turbulent momentum transfer_
