@@ -1,6 +1,6 @@
-### Visible and Near Infrared
+### 1. Visible and Near Infrared
 [Link to another page](./VNIR.html).
-### Thermal Infrared
+### 2. Thermal Infrared
 [Link to another page](./TIR.html).
-### Microwave
+### 3. Microwave
 [Link to another page](./MW.html).
