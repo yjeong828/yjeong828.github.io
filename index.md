@@ -4,11 +4,11 @@ layout: default
 
 # Education
 
-#### Delft University of Technology
+#### Delft University of Technology | Aug 2028 (expected)
 _Department of Civil Engineering and Geoscience_ \
 _MS in Earth, Climate, and Technology_ 
 
-#### Chungnam National University
+#### Chungnam National University | Aug 2022
 _Department of Oceanography_ \
 _BS in Marine Environmental Sciences_
 
