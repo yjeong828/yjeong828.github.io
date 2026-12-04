@@ -17,7 +17,7 @@ _BS in Marine Environmental Sciences_
 * This will be updated soon.
 
 # Coursework
-This is where I summarize what I have learned with my words during classes.
+This is where I summarize what I have learned during classes.
 ### Dynamics of Fluids and Solids
 [Link to another page](./DSF.html).
 ### Modeling, Uncertainty and Data for Engineers
