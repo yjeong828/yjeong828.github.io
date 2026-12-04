@@ -2,3 +2,12 @@
 //     @import "{{ site.theme }}";
 // Then using this theme with jekyll-remote-theme will work fine.
 @import "jekyll-theme-slate";
+
+.zip_download_link,
+.tar_download_link {
+  display: block;
+  position: relative;   /* needed for z-index to apply */
+  z-index: 10;          /* lifts it above whatever overlaps it */
+  width: 90px;
+  height: 90px;
+}
