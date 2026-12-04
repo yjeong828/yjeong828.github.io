@@ -12,7 +12,7 @@ _MS in Earth, Climate, and Technology_
 _Department of Oceanography_ \
 _BS in Marine Environmental Sciences_
 
-# Past Research Experience
+# Past Research Activity
 
 * This will be updated soon.
 
