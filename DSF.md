@@ -2,8 +2,8 @@
 layout: default
 ---
 
-## Welcome to another page
+### Balanced Flow
+[Link to another page](./DSF/BF.html).
 
-_yay_
 
 [back](./)
