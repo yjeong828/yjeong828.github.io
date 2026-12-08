@@ -12,4 +12,9 @@ I would expect that water is in constant motion, maybe convection.
 It explains that horizontal pressure gradient is balanced by Coriolis force. When we have high and low pressure, the first thing what fluids in high pressure would think is to go towards the low pressure. The fluids actually starts to move to where the low pressure is at, but it is also under the influence of Earth's rotation. This indicates an important thing when talking about geostrophic balance, which is the fact that our flow has very low Rossby number ($R_O = \frac{U}{fL} << 1$).
 
 $$u_g = - \frac{1}{f \rho} \frac{\partial P}{\partial y}$$
+
 $$v_g = \frac{1}{f \rho} \frac{\partial P}{\partial x}$$
+
+In vector form, it goes like:
+
+$$U_g = \frac{1}{f \rho} \widehat z \times \nabla \eta$$
