@@ -7,7 +7,11 @@ $$\frac{dP}{dz} = - \rho g$$
 
 We can integrate through the whole water column on both sides to get analytical solutions for pressure.
 
-$$$\int_{P(z)}^{P(0)}dP = - \int_z^{\eta}\rho g dz$$
+$$\int_{P(z)}^{P(0)}dP = - \int_z^{\eta}\rho g dz$$
+
+$$P(0) - P(z) = - \rho g(\eta - z)$$
+
+$$P(z) = P(0) + \rho g (\eta - z)$$
 
 What if our planet doesn't hold hydrostatic balance? What if it holds hydrodynamic imbalance? then what would happen?
 I would expect that water is in constant motion, maybe convection.
