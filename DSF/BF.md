@@ -13,6 +13,10 @@ $$P(0) - P(z) = - \rho g(\eta - z)$$
 
 $$P(z) = P(0) + \rho g (\eta - z)$$
 
+It is actually like this:
+
+$$P(x,y,z) = P(0) + \rho g (\eta (x,y) - z)$$
+
 What if our planet doesn't hold hydrostatic balance? What if it holds hydrodynamic imbalance? then what would happen?
 I would expect that water is in constant motion, maybe convection.
 
