@@ -1,9 +1,13 @@
-Fluid problems we see in real life are rarely in a steady state ($\frac{Du}{Dt} = 0$). They are mostly in accelerated motion that is driven by some kind of force imbalance and try to reach the equilibrium state. However, it is nice to start understanding them by assuming a steady state condition and characterize some of those external forces that drive unsteady motion later on.
+Fluid problems we see in real life are rarely in a steady state ($\frac{Du}{Dt} = 0$). They are mostly in accelerated/deaccelerated motion that is driven by some kind of force imbalance and try to reach the equilibrium state. Then why should we learn this? Well, it is nice to start off by assuming a steady state condition to understand what things initially were and characterize some of those external forces and physical processes that drive unsteady motion later on.
 
 ## What is Hydrostatic Balance?
 It describes the balance between gravitational force of a water parcel and vertical pressure gradient, and this is why we don't see any motion from a cup of water sitting on a table. The bigger pressure at the bottom of a water parcel (Buoyancy F.) is exactly the same as the sum of pressure at the top and the weight of the water parcel itself.
 
 $$\frac{dP}{dz} = - \rho g$$
+
+We can integrate through the whole water column on both sides to get analytical solutions for pressure.
+
+$$$\int_{P(z)}^{P(0)}dP = - \int_z^{\eta}\rho g dz$$
 
 What if our planet doesn't hold hydrostatic balance? What if it holds hydrodynamic imbalance? then what would happen?
 I would expect that water is in constant motion, maybe convection.
@@ -17,4 +21,4 @@ $$v_g = \frac{1}{f \rho} \frac{\partial P}{\partial x}$$
 
 In vector form, it goes like:
 
-$$U_g = \frac{1}{f \rho} \widehat z \times \nabla \eta$$
+$$U_g = \frac{1}{f \rho} \widehat z \times \nabla P$$
