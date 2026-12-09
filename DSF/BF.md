@@ -32,9 +32,11 @@ In vector form, it goes like:
 $$U_g = \frac{1}{f \rho} \widehat z \times \nabla P$$
 
 We can also rewrite this equation as a function of free surface displacement ($\eta$) since pressure in water column at the surface is largely determined by sea surface height:
+
 $$U_g = \frac{1}{f \rho} \widehat z \times \nabla \eta$$
 
 If we assume constant density for the entire ocean, $U_g$ would be the same at depth. However, it is not the case for the real ocean. So we need to take into account the spatial density variation. If we take derivative the geostrophic velocity equation with respect to z and incorporate the hydrostatic balance equation, something interesting happens:
 
 $$\frac{dU_g}{dz} = - \frac{g}{f \rho_0} \frac{d \bar \rho}{dz}$$
 
+This is called thermal wind equation. It is not actually referring to "wind", but more like a density-driven vertical geostrophic flow velocity gradient. What actually happens is that horizontal pressure gradient is balanced by horizontal density gradient, which makes the slope of pressure difference gets milder because higher density water causes faster, steeper pressure change with depth. You wouldn't notice this at the surface of the ocean, but as you go deeper, horizontal pressure gradient gets weaker and weaker, and it eventually gets to the point where there is much less horizontal pressure difference, which means much less geostrophic flow. For mathematics to hold this, lower SSH has higher water density, which is about consistent with reality because ocean at the polar regions (cold dense water) has lower SSH, whereas ocean in the equatorial regions (warm light water) has higher SSH. 
