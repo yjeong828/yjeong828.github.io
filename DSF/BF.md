@@ -30,3 +30,11 @@ $$v_g = \frac{1}{f \rho} \frac{\partial P}{\partial x}$$
 In vector form, it goes like:
 
 $$U_g = \frac{1}{f \rho} \widehat z \times \nabla P$$
+
+We can also rewrite this equation as a function of free surface displacement ($\eta$) since pressure in water column at the surface is largely determined by sea surface height:
+$$U_g = \frac{1}{f \rho} \widehat z \times \nabla \eta$$
+
+If we assume constant density for the entire ocean, $U_g$ would be the same at depth. However, it is not the case for the real ocean. So we need to take into account the spatial density variation. If we take derivative the geostrophic velocity equation with respect to z and incorporate the hydrostatic balance equation, something interesting happens:
+
+$$\frac{dU_g}{dz} = - \frac{g}{f \rho_0} \frac{d \bar \rho}{dz}$$
+
