@@ -4,6 +4,6 @@ Observation is the most direct way to investigate our planet, and this can be ac
 
 ### 2. Thermal Infrared
 
-### 3. Microwave
+### 3. Passive Microwave
 
- 
+### 4. Active Microwave
