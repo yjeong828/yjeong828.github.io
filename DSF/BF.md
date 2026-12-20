@@ -1,11 +1,13 @@
 Fluid problems we see in real life are rarely in a steady state ($\frac{Du}{Dt} = 0$). They are mostly in accelerated/deaccelerated motion that is driven by some kind of force imbalance and try to reach the equilibrium state. Then why should we learn this? Well, it is nice to start off by assuming a steady state condition to understand what things initially were and characterize some of those external forces and physical processes that drive unsteady motion later on.
 
 ## What is Hydrostatic Balance?
-It describes the balance between gravitational force of a water parcel and vertical pressure gradient, and this is why we don't see any motion from a cup of water sitting on a table. The bigger pressure at the bottom of a water parcel (Buoyancy F.) is exactly the same as the sum of pressure at the top and the weight of the water parcel itself.
+Why would someone even need to figure out this kind of balance in the first place? Well, a cup of water at rest on a table doesn't show any motion, and this is actually not trivial because there must be a force balance that prevents water to move. So what are they?
 
-$$\frac{dP}{dz} = - \rho g$$
+It turns out gravitational force of a water parcel and vertical pressure gradient are balanced each other. In other words, the bigger pressure at the bottom of a water parcel (Buoyancy F.) is exactly the same as the sum of pressure at the top and the weight of the water parcel itself. This long description can be condensed down into a simple mathematical expression like this:
 
-We can integrate through the whole water column on both sides to get analytical solutions for pressure.
+$$\frac{dP}{dz} = - \rho g \tag{1}$$
+
+It is fundamental and simple but beautiful nature of our fluid. We can derive an analytical solution of pressure for any location by integrating the whole water column as follows:
 
 $$\int_{P(z)}^{P(0)}dP = - \int_z^{\eta}\rho g dz$$
 
