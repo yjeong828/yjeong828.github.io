@@ -16,6 +16,7 @@ This equation tells you there will be this amount of electromagnetic radiation e
 When lights travel through the atmosphere, they interact with air molecules and sometimes get scattered.  
 
 #### NDVI (Normalized Difference Vegetation Index)
+![VNIR_spectrum](./VNIR_NDVI.png)
 
 $$NDVI = \frac{NIR-Red}{NIR+Red}$$
 
