@@ -25,5 +25,5 @@ $$NBR = \frac{SWIR2 - NIR}{SWIR2 + NIR}$$
 
 #### NDSI (Normalized Difference Snow Index)
 
-$$$NDSI = \frac{G - SWIR1}{G + SWIR1}$
+$$NDSI = \frac{G - SWIR1}{G + SWIR1}$$
 
