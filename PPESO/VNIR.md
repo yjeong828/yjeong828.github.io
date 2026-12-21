@@ -5,11 +5,8 @@ It is the most immediate way to measure Earth's surface by optical sensors on sa
 
 This VNIR is largely used to observe vegetation on the surface. However, while an electromagnetic wave travels through the air and interacts with a substance, we need to take into account a few things to consider when analyzing reflected radiance. Additionally, there are some indicies that help us better identify target objects, which is simple mathematics but need some thinking for sure.
 
-#### Stefan-Boltzmann Law
-$$M = \sigma T^4 \tag{1}$$
-#### Kirchhoff's Law
-$$M = \epsilon \sigma T^4 \tag{2}$$
 #### Plank's Law
+$$M = \frac{c1}{\lambda^5 (e^{\frac{c2}{\lambda T}} - 1)} \tag{1}$$
 
 #### Rayleigh Scattering
 
