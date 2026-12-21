@@ -27,9 +27,9 @@ $$NDVI = \frac{NIR-Red}{NIR+Red}$$
 
 #### NBR (Normalized Burn Ratio)
 
-$$NBR = \frac{SWIR2 - NIR}{SWIR2 + NIR}$$
+$$NBR = \frac{SWIR_2 - NIR}{SWIR_2 + NIR}$$
 
 #### NDSI (Normalized Difference Snow Index)
 
-$$NDSI = \frac{G - SWIR1}{G + SWIR1}$$
+$$NDSI = \frac{G - SWIR_1}{G + SWIR_1}$$
 
