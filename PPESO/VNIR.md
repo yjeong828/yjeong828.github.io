@@ -8,7 +8,9 @@ This VNIR is largely used to observe vegetation on the surface. However, while a
 #### Plank's Law
 $$M = \frac{c1}{\lambda^5 (e^{\frac{c2}{\lambda T}} - 1)} \tag{1}$$
 
-$$\frac{dP}{dz} = - \rho g \tag{1}$$
+$$M = \frac{c1}{\lambda^5 (e^{\frac{c2}{\lambda T}} - 1)} \tag{1}$$
+
+$$M = \frac{c1}{\lambda^5 (e^{\frac{c2}{\lambda T}} - 1)}$$
 
 $, where M: Exiting radiation per unit area at wavelength, c1 and c2: constants, T: temperature [K]$
 
