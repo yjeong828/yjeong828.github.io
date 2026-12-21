@@ -5,8 +5,10 @@ Observation is the most direct way to investigate our planet, and this can be ac
 
 #### Stefan-Boltzmann Law
 $$M = \sigma T^4 \tag{1}$$
+
 #### Kirchhoff's Law
 $$M = \epsilon \sigma T^4 \tag{2}$$
+
 #### Plank's Law
 
 #### Rayleigh Scattering
