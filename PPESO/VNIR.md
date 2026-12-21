@@ -8,9 +8,12 @@ This VNIR is largely used to observe vegetation on the surface. However, while a
 #### Plank's Law
 $$M = \frac{c1}{\lambda^5 (e^{\frac{c2}{\lambda T}} - 1)} \tag{1}$$
 
-$, where M: Exiting radiation per unit area at wavelength, c1 and c2: constants, T: temperature [K]$
+, where M: Exiting radiation per unit area at wavelength, c1 and c2: constants, T: temperature [K]
+
+This equation tells you there will be this amount of electromagnetic radiation emitted by blackbody at certain wavelengths and temperature. This implies why animals on Earth have evolved to be most sensitive to visible light because there is a lot more energy concentrated in the VIS spectrum.
 
 #### Rayleigh Scattering
+When lights travel through the atmosphere, they interact with air molecules and sometimes get scattered.  
 
 #### NDVI
 
