@@ -15,8 +15,15 @@ This equation tells you there will be this amount of electromagnetic radiation e
 #### Rayleigh Scattering
 When lights travel through the atmosphere, they interact with air molecules and sometimes get scattered.  
 
-#### NDVI
+#### NDVI (Normalized Difference Vegetation Index)
 
-#### NBR
+$$NDVI = \frac{NIR-Red}{NIR+Red}$$
 
-#### NDSI
+#### NBR (Normalized Burn Ratio)
+
+$$NBR = \frac{SWIR2 - NIR}{SWIR2 + NIR}$$
+
+#### NDSI (Normalized Difference Snow Index)
+
+$$$NDSI = \frac{G - SWIR1}{G + SWIR1}$
+
