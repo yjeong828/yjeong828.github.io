@@ -1,3 +1,5 @@
+![VNIR_spectrum](./VNIR_transmission.png)
+
 ![VNIR_spectrum](./VNIR_spectrum.png)
 
 #### Stefan-Boltzmann Law
