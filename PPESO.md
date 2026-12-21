@@ -1,7 +1,7 @@
 Observation is the most direct way to investigate our planet, and this can be achieved through numerous ways. What sets satellite remote sensing apart is to be able to look at the same material with different perspectives. Every object shows its unique reaction with electromagnetic waves and we can quantify desired properties by examining how much it absorbs or reflects a certain wavelength. However, analyzing a signal that bounces back to a sensor is sometimes a bummer because there could be a lot of perturbations that can be involved throughout the whole process of radiation hitting the object, bouncing back, and traveling through the air. Therefore, what I expect to learn through this class is to figure out what physical principles lie behind an object shows the unique response, what kind of methods we can use to measure our variable of interest, why and how much uncertainty can be involved in the retrieved data, and how we can take those into account when analyzing a property.
 
 ### Basics of Remote Sensing
-![VNIR_spectrum](./VNIR_MultipleThings.png)
+![VNIR_spectrum](./assets/images/VNIR_MultipleThings.png)
 
 Electromagnetic waves travel all around the universe and this energy reacts all these different things in different ways based on the property of that substance. As this energy is making it through our atmosphere or when it runs into some type of matter, multiple things can happen.
 
