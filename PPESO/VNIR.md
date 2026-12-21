@@ -1,4 +1,4 @@
-![VNIR_spectrum](./VNIR_transmission.png)
+![VNIR_spectrum](./VNIR_MultipleThings.png)
 Electromagnetic waves travel all around the universe and multiple things can happen as this energy is making it through our atmosphere or when it runs into some type of matter. This energy reacts all these different things in different ways based on the property of that substance. We have different names for these different things that can happen.
 
 Transmission: Energy passes through the substance. The atmosphere, for example, transmits a lot of solar energy and ultimately it makes it to Earth's surface. A window is also really good at transmitting visible light. Something that doesn't transmit well is an opaque wall.
