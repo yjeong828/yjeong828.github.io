@@ -1,1 +1,1 @@
-![VNIR_spectrum](../../assets/images/VNIR_spectrum.png)
+![VNIR_spectrum](./VNIR_spectrum.png)
