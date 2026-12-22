@@ -65,7 +65,7 @@ $$\frac{\partial P}{\partial x} = g(\eta - z) \frac{\partial \rho}{\partial x} +
 
 Again, Plugging it into geostrophic balance equation gives us:
 
-$$u = -\frac{g}{f} \frac{\partial eta}{\partial y} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial y} \quad \text{and} \quad v = \frac{g}{f} \frac{\partial eta}{\partial x} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial x} \tag{14}$$
+$$u = -\frac{g}{f} \frac{\partial \eta}{\partial y} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial y} \quad \text{and} \quad v = \frac{g}{f} \frac{\partial \eta}{\partial x} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial x} \tag{14}$$
 
 In vector form:
 
