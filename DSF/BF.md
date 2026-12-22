@@ -34,7 +34,7 @@ $$0 = -\frac{1}{\rho} \nabla P - f \hat{z} \times \vec{u} \tag{7}$$
 
 Having 0 in our momentum equation is so beautiful. Writing down for each velocity component gives us geostrophic velocity:
 
-$$u_g = - \frac{1}{\rho f} \frac{\partial P}{\partial y} \text{and} v_g = \frac{1}{\rho f} \frac{\partial P}{\partial x} \tag{8}$$
+$$u_g = - \frac{1}{\rho f} \frac{\partial P}{\partial y} \quad \text{and} \quad v_g = \frac{1}{\rho f} \frac{\partial P}{\partial x} \tag{8}$$
 
 In vector form, it goes like:
 
@@ -42,11 +42,11 @@ $$\vec{u}_g = \frac{1}{f \rho} \widehat z \times \nabla P \tag{9}$$
 
 We can also rewrite this equation as a function of free surface displacement ($\eta$) since pressure in water column at the surface is largely determined by sea surface height. In order to do that, we need to take derivative of P from our analytical solution (5) w.r.t. spatial coordinates assuming $\rho = \text{const.}$:
 
-$$\frac{\partial P}{\partial x} = \rho g \frac{\partial \eta}{\partial x} \text{and} \frac{\partial P}{\partial y} = \rho g \frac{\partial \eta}{\partial y} \tag{10}$$
+$$\frac{\partial P}{\partial x} = \rho g \frac{\partial \eta}{\partial x} \quad \text{and} \quad \frac{\partial P}{\partial y} = \rho g \frac{\partial \eta}{\partial y} \tag{10}$$
 
 We can plug them into our geostrophic balance equation:
 
-$$u_g = - \frac{g}{f} \frac{\partial \eta}{\partial y} \text{and} v_g = \frac{g}{f} \frac{\partial \eta}{\partial x} \tag{11}$$
+$$u_g = - \frac{g}{f} \frac{\partial \eta}{\partial y} \quad \text{and} \quad v_g = \frac{g}{f} \frac{\partial \eta}{\partial x} \tag{11}$$
 
 Again, vector form would be like:
 
@@ -65,7 +65,7 @@ $$\frac{\partial P}{\partial x} = g(\eta - z) \frac{\partial \rho}{\partial x} +
 
 Again, Plugging it into geostrophic balance equation gives us:
 
-$$u = -\frac{g}{f} \frac{\partial eta}{\partial y} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial y} \text{and} v = \frac{g}{f} \frac{\partial eta}{\partial x} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial x} \tag{14}$$
+$$u = -\frac{g}{f} \frac{\partial eta}{\partial y} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial y} \quad \text{and} \quad v = \frac{g}{f} \frac{\partial eta}{\partial x} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial x} \tag{14}$$
 
 In vector form:
 
