@@ -25,6 +25,10 @@ When it is scattered, it is scattered in all directions (Isotropic Scattering). 
 
 $$NDVI = \frac{NIR-Red}{NIR+Red}$$
 
+This is a clever way to better distinguish vegetation areas from undesired objects. Since plants show strong reflectance in NIR spectrum (less sensitive) and strong absorption in red (more sensitive), adopting these two spectrum allows us to see a clear distinction of plants by indicating with numbers ranging from 0 to 1.
+
+The way it works is to put less sensitive spectrum in the front and more sensitive one in the back. When plants are healthy and green, the numerator of NDVI goes up and the denominator goes down, making it the index bigger, and vice versa.
+
 #### NBR (Normalized Burn Ratio)
 
 $$NBR = \frac{SWIR_2 - NIR}{SWIR_2 + NIR}$$
