@@ -65,10 +65,10 @@ $$\frac{\partial P}{\partial x} = g(\eta - z) \frac{\partial \rho}{\partial x} +
 
 Again, Plugging it into geostrophic balance equation gives us:
 
-$$u = -\frac{g}{f} \frac{\partial \eta}{\partial y} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial y} \quad \text{and} \quad v = \frac{g}{f} \frac{\partial \eta}{\partial x} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial x} \tag{14}$$
+$$u = -\frac{g}{f} \frac{\partial \eta}{\partial y} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial y} \quad \text{and} \quad v = \frac{g}{f} \frac{\partial \eta}{\partial x} + \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial x} \tag{14}$$
 
 In vector form:
 
-$$\vec{u}_g = \frac{g}{f} \widehat z \times \nabla \eta + \frac{g(\eta - z)}{\rho_0 f} z \times \nabla \bar{\rho} \tag{15}$$
+$$\vec{u}_g = \frac{g}{f} \widehat z \times \nabla \eta + \frac{g(\eta - z)}{\rho_0 f} \widehat z \times \nabla \bar{\rho} \tag{15}$$
 
 This is called thermal wind equation. It is not actually referring to "wind", but more like a density-driven vertical geostrophic flow velocity gradient. What actually happens is that horizontal pressure gradient is balanced by horizontal density gradient, which makes the slope of pressure difference gets milder because higher density water causes faster, steeper pressure change with depth. You wouldn't notice this at the surface of the ocean, but as you go deeper, horizontal pressure gradient gets weaker and weaker, and it eventually gets to the point where there is much less horizontal pressure difference, which means much less geostrophic flow. For mathematics to hold this, lower SSH has higher water density, which is about consistent with reality because ocean at the polar regions (cold dense water) has lower SSH, whereas ocean in the equatorial regions (warm light water) has higher SSH. 
