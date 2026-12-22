@@ -24,24 +24,51 @@ This is a random question: What if our planet doesn't hold hydrostatic balance? 
 ## What is Geostrophic Balance?
 Again, why did the first person who came up with this balance have to do this? Well, Fluids don't move as we intuitively thought it would do. When we take two pressure zones in the atmosphere, one is higher than the other, air doesn't directly flow from high to low pressure but they rather follow along isobars. Why does this happen?  
 
-It turns out horizontal pressure gradient is balanced by Coriolis force. To be more specific, Coriolis F. makes a flow divert into the right ($f > 0$). The interesting point is that it doesn't make the flow divert more than 90 degree but follow the tangential direction of isobar. This is not so trivial. How come those two forces end up exerting exactly the same amount of force but opposite direction?
+It turns out horizontal pressure gradient is balanced by Coriolis force. To be more specific, Coriolis F. makes a flow divert into the right ($f > 0$). The interesting point is that it doesn't make the flow divert more than 90 degree but follow the tangential direction of isobar. This is not so trivial. How come those two forces end up exerting exactly the same amount of force but opposite direction? We can derive this balance from Navier-Stokes equation.
 
-Not all fluid motion is dominated by this balance. Thankfully, a lot of fluid problems in atmospheric and ocean sciences are in this category due to the large spatial scale, which means $R_o = \frac{U}{fL} << 1$. If our problems of interest are something like coastal capillary waves that inertia dominates Coriolis F., we won't see them. 
+$$\frac{D\vec{u}}{Dt} = -\frac{1}{\rho} \nabla P + \nu \nabla^2 \vec{u} -f \hat{z} \times \vec{u} + F$$
 
-$$u_g = - \frac{1}{f \rho} \frac{\partial P}{\partial y}$$
+If we assume a steady state condition and neglect viscous F., we end up with:
 
-$$v_g = \frac{1}{f \rho} \frac{\partial P}{\partial x}$$
+$$0 = -\frac{1}{\rho} \nabla P - f \hat{z} \times \vec{u}$$
+
+Having 0 in our momentum equation is so beautiful. Writing down for each velocity component gives us geostrophic velocity:
+
+$$u_g = - \frac{1}{\rho f} \frac{\partial P}{\partial y} \text{and} v_g = \frac{1}{\rho f} \frac{\partial P}{\partial x}$$
 
 In vector form, it goes like:
 
-$$U_g = \frac{1}{f \rho} \widehat z \times \nabla P$$
+$$\vec{u}_g = \frac{1}{f \rho} \widehat z \times \nabla P$$
 
-We can also rewrite this equation as a function of free surface displacement ($\eta$) since pressure in water column at the surface is largely determined by sea surface height:
+We can also rewrite this equation as a function of free surface displacement ($\eta$) since pressure in water column at the surface is largely determined by sea surface height. In order to do that, we need to take derivative of P from our analytical solution (5) w.r.t. spatial coordinates assuming $\rho = \text{const.}$:
 
-$$U_g = \frac{1}{f \rho} \widehat z \times \nabla \eta$$
+$$\frac{\partial P}{\partial x} = \rho g \frac{\partial \eta}{\partial x} \text{and} \frac{\partial P}{\partial y} = \rho g \frac{\partial \eta}{\partial y}$$
 
-If we assume constant density for the entire ocean, $U_g$ would be the same at depth. However, it is not the case for the real ocean. So we need to take into account the spatial density variation. If we take derivative the geostrophic velocity equation with respect to z and incorporate the hydrostatic balance equation, something interesting happens:
+We can plug them into our geostrophic balance equation:
 
-$$\frac{dU_g}{dz} = - \frac{g}{f \rho_0} \frac{d \bar \rho}{dz}$$
+$$u_g = - \frac{g}{f} \frac{\partial \eta}{\partial y} \text{and} v_g = \frac{g}{f} \frac{\partial \eta}{\partial x}
+
+Again, vector form would be like:
+
+$$\vec{u}_g = \frac{1}{f \rho} \widehat z \times \nabla \eta$$
+
+Not all fluid motion is dominated by this balance. Thankfully, a lot of fluid problems in atmospheric and ocean sciences are in this category due to the large spatial scale compared to their inertial force, which means $R_o = \frac{U}{fL} << 1$. If our problems of interest are something like coastal waves where inertial F. dominates Coriolis F. and spatial scale is small enough, we don't really notice it clearly (it is still there though). 
+
+If we assume constant density for the entire ocean, $\vec{u}_g$ would be the same at depth. However, it is proven by observations that geostrophic velocity actually decreases with depth. Why is that?
+
+## What is Thermal Wind Balance?
+The reason is horizontal density gradient. Just like pressure gradient, fluids flow from high density to low density, and this is the one that reduces geostrophic velocity at depth. How do we express this phenomenon as mathematical expressions? We've kind of already done it. 
+
+We need to treat density as a function of spatial coordinates. So taking derivative of P actually goes like this:
+
+$$\frac{\partial P}{\partial x} = g(\eta - z) \frac{\partial \rho}{\partial x} + \rho g \frac{\partial \eta}{\partial x}$$
+
+Again, Plugging it into geostrophic balance equation gives us:
+
+$$u = -\frac{g}{f} \frac{\partial eta}{\partial y} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial y} \text{and} v = \frac{g}{f} \frac{\partial eta}{\partial x} - \frac{g(\eta - z)}{\rho_0 f} \frac{\partial \bar{\rho}}{\partial x}$$
+
+In vector form:
+
+$$\vec{u}_g = \frac{g}{f} \widehat z \times \nabla \eta + \frac{g(\eta - z)}{\rho_0 f} z \times \nabla \bar{\rho}$$
 
 This is called thermal wind equation. It is not actually referring to "wind", but more like a density-driven vertical geostrophic flow velocity gradient. What actually happens is that horizontal pressure gradient is balanced by horizontal density gradient, which makes the slope of pressure difference gets milder because higher density water causes faster, steeper pressure change with depth. You wouldn't notice this at the surface of the ocean, but as you go deeper, horizontal pressure gradient gets weaker and weaker, and it eventually gets to the point where there is much less horizontal pressure difference, which means much less geostrophic flow. For mathematics to hold this, lower SSH has higher water density, which is about consistent with reality because ocean at the polar regions (cold dense water) has lower SSH, whereas ocean in the equatorial regions (warm light water) has higher SSH. 
