@@ -1,7 +1,7 @@
 # Thermal InfraRed
 ![TIR_Spectrum](./TIR_Spectrum.png)
 
-Every object that is above 0K emits their own energy (radiation) by agitated molecules colliding each other. Sensors at the Top of the Atmosphere measure how much energy an object emits and determine desired properties. Since we are dealing with longer wavelength than VNIR, the energy level is also lower. We also need to consider atmospheric attenuation by gas molecules. Radiance at some spectral range doesn't even make it to the sensor due to the strong absorption by H2O, and we can identify on the figure above. So those spectrum 3-5 $\mu m$ (MWIR) and 8-14 $\mu m$ (LWIR) are where energy can pass through and we are going to look at.
+Every object that is above 0K emits their own energy (radiation) by agitated molecules colliding each other. Sensors at the Top of the Atmosphere measure how much energy an object emits and determine desired properties. Since we are dealing with longer wavelength than VNIR, the energy level is also lower. Spatial resolution is also coarser than VNIR. We also need to consider atmospheric attenuation by gas molecules. Radiance at some spectral range doesn't even make it to the sensor due to the strong absorption by H2O, and we can identify on the figure above. So those spectrum 3-5 $\mu m$ (MWIR) and 8-14 $\mu m$ (LWIR) are where energy can pass through and we are going to look at.
 
 #### Planck's Radiation Law
 It comes back again.
