@@ -1,4 +1,13 @@
 # Thermal InfraRed
 ![TIR_Spectrum](./TIR_Spectrum.png)
 
-Every object that is above 0K emits their own energy (radiation) by agitated molecules colliding each other. Sensors at the Top of the Atmosphere measure how much energy an object emits and determine desired properties. Since we are dealing with longer wavelength than VNIR, the energy level is also lower. We also need to consider atmospheric attenuation by gas molecules. Radiance at some spectral range doesn't even make it to the sensor, and we can identify on the figure above. 
+Every object that is above 0K emits their own energy (radiation) by agitated molecules colliding each other. Sensors at the Top of the Atmosphere measure how much energy an object emits and determine desired properties. Since we are dealing with longer wavelength than VNIR, the energy level is also lower. We also need to consider atmospheric attenuation by gas molecules. Radiance at some spectral range doesn't even make it to the sensor due to the strong absorption by H2O, and we can identify on the figure above. So those spectrum 3-5 $\mu m$ (MWIR) and 8-14 $\mu m$ (LWIR) are where energy can pass through and we are going to look at.
+
+#### Planck's Radiation Law
+It comes back again.
+
+At this wavelength, at this blackbody temperature, you will get this electromagnetic radiation. This is what this equation tells you.
+
+$$S(\lambda) = \frac{2 \pi h c^2}{\lambda^5} \frac{1}{e^{\frac{ch}{\lambda k T}} - 1}$$
+
+, where $S(\lambda)$: emitted radiation at a certain wavelength [W m^{-3}], h: Planck's constant, k: Boltzmann constant, c: speed of light
