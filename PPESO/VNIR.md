@@ -5,11 +5,11 @@ It is the most immediate way to measure Earth's surface by optical sensors on sa
 
 This VNIR is largely used to observe vegetation on the surface. However, while an electromagnetic wave travels through the air and interacts with a substance, we need to take into account a few things to consider when analyzing reflected radiance. Additionally, there are some indicies that help us better identify target objects, which is simple mathematics but need some thinking for sure.
 
-#### Plank's Law
+#### Plank's Radiation Law
 
 $$M = \frac{c_1}{\lambda^5 (e^{\frac{c_2}{\lambda T}} - 1)} \tag{1}$$
 
-, where M: Exiting radiation per unit area at wavelength, c1 and c2: constants, T: temperature [K]
+, where M: Exiting radiation per unit area at wavelength [$W m^{-2} \micro\meter^{-1}$], c1 and c2: constants, T: temperature [K]
 
 This equation tells you there will be this amount of electromagnetic radiation emitted by blackbody at certain wavelengths and temperature. This implies why animals on Earth have evolved to be most sensitive to visible light because there is a lot more energy concentrated in the VIS spectrum.
 
