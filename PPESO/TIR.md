@@ -17,4 +17,4 @@ It tells you total spectral radient emission across all wavelength. Integration 
 
 $$S = \sigma T^4$$
 
-, where $\sigma$: Stefan-Boltzmann constant $\left( =5.67 \times 10^{-8} W m^{-2} K^{-4} \right)
+, where $\sigma$: Stefan-Boltzmann constant $\left( =5.67 \times 10^{-8} W m^{-2} K^{-4} \right)$
