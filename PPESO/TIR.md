@@ -30,4 +30,13 @@ Then why do we need to consider this emissivity? The property that we want to kn
 
 $$\sigma T_{rad}^4 = \epsilon \sigma T_{kin}^4$$
 
+#### Kirchhoff's Law
+It is actually taking about conservation of energy. Incident radient energy consists of reflectance and emittance.
+
+$$\rho + \tau = 1$$
+
+, where $\rho$: reflectance, $\tau$: emittance
+
+So if an object has high reflectivity, it has to have low emissivity.
+
 
