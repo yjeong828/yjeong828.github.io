@@ -10,13 +10,24 @@ It comes back again.
 
 At this wavelength, at this blackbody temperature, you will get this electromagnetic radiation. This is what this equation tells you.
 
-$$S(\lambda) = \frac{2 \pi h c^2}{\lambda^5} \frac{1}{e^{\frac{ch}{\lambda k T}} - 1}$$
+$$S(\lambda) = \frac{2 \pi h c^2}{\lambda^5} \frac{1}{e^{\frac{ch}{\lambda k T}} - 1} \tag{1}$$
 
 , where $S(\lambda)$: emitted radiation at a certain wavelength $\left[ W m^{-2} \mu m^{-1}\right]$, h: Planck's constant, k: Boltzmann constant, c: speed of light
 
 #### Stefan-Boltzmann's Law
 It tells you total spectral radient emission across all wavelength. Integration the equation from Planck's Law over wavelength gives us:
 
-$$S = \sigma T^4$$
+$$S = \sigma T^4 \tag{2}$$
 
 , where $\sigma$: Stefan-Boltzmann constant $\left( =5.67 \times 10^{-8} W m^{-2} K^{-4} \right)$
+
+#### Emissivity
+Nearly any object on Earth has emission. What's emission? It says an object emits heat by absorbed radiation. Then what's emissivity? Well, if it absorbs all radiation and make them become a part of their body, this is when the blackbody concept comes along. However, no object on Earth is blackbody, which means they absorb a certain wavelength of radiation and reflect the others. This also indicates one object could act like a blackbody at a certain spectrum. So comparing radient emittance of an object to a blackbody gives us the emissivity. How much can it emit radiance compared to a blackbody? Can it do as much as a blackbody? then it means emissivity is 1.
+
+$$\epsilon(\lambda) = \frac{S'(\lambda)}{S(\lambda)}$$
+
+Then why do we need to consider this emissivity? The property that we want to know is kinetic temperature of an object. But what we are actually measuring is radient temperature. What we can measure with thermometer is kinetic temperature. But we are trying to use a radiometer at the top of the atm.
+
+$$\sigma T_{rad}^4 = \epsilon \sigma T_{kin}^4$$
+
+
