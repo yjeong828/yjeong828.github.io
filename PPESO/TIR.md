@@ -10,4 +10,4 @@ At this wavelength, at this blackbody temperature, you will get this electromagn
 
 $$S(\lambda) = \frac{2 \pi h c^2}{\lambda^5} \frac{1}{e^{\frac{ch}{\lambda k T}} - 1}$$
 
-, where $S(\lambda)$: emitted radiation at a certain wavelength $\left[ W m^{-3} \right]$, h: Planck's constant, k: Boltzmann constant, c: speed of light
+, where $S(\lambda)$: emitted radiation at a certain wavelength $\left[ W m^{-2} \mu m^{-1}\right]$, h: Planck's constant, k: Boltzmann constant, c: speed of light
