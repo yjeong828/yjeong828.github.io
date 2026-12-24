@@ -5,7 +5,7 @@ layout: default
 ### 1. Balanced Flow
 [Link to another page](./DSF/BF.html).
 
-### 2. Ekman Flow
+### 2. Wind-Driven Circulation
 [Link to another page](./DSF/EF.html).
 
 
