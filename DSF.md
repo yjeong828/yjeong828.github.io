@@ -6,7 +6,9 @@ layout: default
 [Link to another page](./DSF/BF.html).
 
 ### 2. Wind-Driven Circulation
-[Link to another page](./DSF/EF.html).
+[Link to another page](./DSF/WC.html).
 
+### 3. Thermohaline Circulation
+[Link to another page](./DSF/TC.html).
 
 [back](./)
