@@ -1,5 +1,5 @@
 # Wind Driven Circulation
-We have been exploring how different terms in momentum equations are balanced each other, turning into geostrophic currents. But there is one thing that we haven't touched upon yet. Scientists back in the day noticed that atmospheric and oceanic flow don't actually follow along the isobar but move a bit towards the inside of low pressure. We thought PGF and Coriolis F. were perfectly balanced one another but it's not true? Is there another force term that breaks geostrophic balance? What's actually happening in real life?
+We have been exploring how different terms in momentum equations are balanced each other, turning into geostrophic currents. But there is one thing that we haven't touched upon yet. Scientists back in the day noticed that atmospheric and oceanic flow don't actually follow along the isobar but move a bit towards the inside of low pressure at the boundary layer. We thought PGF and Coriolis F. were perfectly balanced one another but it's not true? Is there another force term that breaks geostrophic balance? What's actually happening in real life?
 
 ## Ageostrophic Flow
 Let's bring the momentum equation back here.
@@ -12,4 +12,4 @@ $$ 0 = - \frac{1}{\rho} \nabla P -f \widehat z \times \vec{u} + F$$
 
 So what is F? It is actually frictional force. The way we can think of it is an obstacle that makes Coriolis F. less influential. When a flow occur by PGF, Coriolis F. tries to divert the flow to the right $\left( f > 0 \right)$. But because of friction, the flow doesn't really divert perpendicular but more or less 45 degree to the right from the original direction. That's interesting but still don't really get it. It sounds like somebody just made that up. Let's just try to express them in a mathematical form.
 
-
+$$F = \frac{\tau \left( z + \delta z \right)}{\rho_0 \delta z} \approx \frac{1}{\rho_0} \frac{\partial \tau}{\partial z}$$
