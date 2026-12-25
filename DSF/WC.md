@@ -13,3 +13,7 @@ $$ 0 = - \frac{1}{\rho} \nabla P -f \widehat z \times \vec{u} + F$$
 So what is F? It is actually frictional force. The way we can think of it is an obstacle that makes Coriolis F. less influential. When a flow occur by PGF, Coriolis F. tries to divert the flow to the right $\left( f > 0 \right)$. But because of friction, the flow doesn't really divert perpendicular but more or less 45 degree to the right from the original direction. That's interesting but still don't really get it. It sounds like somebody just made that up. Let's just try to express them in a mathematical form.
 
 $$F = \frac{\vec{\tau} \left( z + \delta z \right) - \vec{\tau} \left( z \right)}{\rho_0 \delta z} \approx \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z}$$
+
+The approximation sign comes from Forward Euler Difference Scheme. What does this term tell us? Vertical wind stress gradient affects the total momentum.
+
+
