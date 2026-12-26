@@ -4,16 +4,26 @@ We have been exploring how different terms in momentum equations are balanced ea
 ## Ageostrophic Flow
 Let's bring the momentum equation back here.
 
-$$\frac{D \vec{u}}{Dt} = - \frac{1}{\rho} \nabla P + \nu \nabla^2 \vec{u} -f \widehat z \times \vec{u} + F$$
+$$\frac{D \vec{u}}{Dt} = - \frac{1}{\rho} \nabla P + \nu \nabla^2 \vec{u} -f \widehat z \times \vec{u} + F \tag{1}$$
 
 If we assume a steady state and a fluid problem that has very low $R_o$ number and ignore a negligible term, we end up with:
 
-$$ 0 = - \frac{1}{\rho} \nabla P -f \widehat z \times \vec{u} + F$$
+$$ 0 = - \frac{1}{\rho} \nabla P -f \widehat z \times \vec{u} + F \tag{2}$$
 
 So what is F? It is actually frictional force. The way we can think of it is an obstacle that makes Coriolis F. less influential. When a flow occur by PGF, Coriolis F. tries to divert the flow to the right $\left( f > 0 \right)$. But because of friction, the flow doesn't really divert perpendicular but more or less 45 degree to the right from the original direction. That's interesting but still don't really get it. It sounds like somebody just made that up. Let's just try to express them in a mathematical form.
 
-$$F = \frac{\vec{\tau} \left( z + \delta z \right) - \vec{\tau} \left( z \right)}{\rho_0 \delta z} \approx \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z}$$
+$$F = \frac{\vec{\tau} \left( z + \delta z \right) - \vec{\tau} \left( z \right)}{\rho_0 \delta z} \approx \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{3}$$
 
 The approximation sign comes from Forward Euler Difference Scheme. What does this term tell us? Vertical wind stress gradient affects the total momentum.
+
+If we decompose our velocity vector into two groups, which is geostrophic and ageostrophic flows, it goes like:
+
+$$\vec{u} = \vec{u}_g + \vec{u}_{ag} \tag{4}$$
+
+We can express $F$ with $\vec{u}_ag$:
+
+$$F = f \widehat z \times \vec{u}_{ag} \tag{5}$$
+
+
 
 
