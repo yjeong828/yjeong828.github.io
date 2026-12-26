@@ -20,9 +20,15 @@ If we decompose our velocity vector into two groups, which is geostrophic and ag
 
 $$\vec{u} = \vec{u}_g + \vec{u}_{ag} \tag{4}$$
 
-We can express $F$ with $\vec{u}_ag$:
+We can express $F$ with $\vec{u}_{ag}$:
 
 $$F = f \widehat z \times \vec{u}_{ag} \tag{5}$$
+
+So the ageostrophic component is expressed by:
+
+$$f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{6}$$ 
+
+We try to focus more on the net mass transport of a flow in Ekman layer. So integrating both sides throughout the whole Ekman layer gives us:
 
 
 
