@@ -14,6 +14,26 @@ So what is F? It is actually frictional force. The way we can think of it is an 
 
 In a boundary layer in the ocean, the term $F$ is considered the wind stress. Let's just try to express them in a mathematical form.
 
+![WindStress](./WindStress.jpg)
+
+If we take an infinitesimal block in a water column that is under the influence of wind stress (i.e. boundary layer), we can express those net wind stress that applies to the single water block.
+
+$$\tau_x \left(  z + \Delta z \right) \Delta x \Delta y - \tau_z \left( z \right) \Delta x \Delta y$$
+
+Since $\tau_x \left(  z + \Delta z \right) = \tau_x \left( z \right) + \frac{\partial \tau_x}{\partial z} \Delta z$ by Forward Euler Difference Scheme,
+
+$$\left( \tau_x \left( z \right) + \frac{\partial \tau_x}{\partial z} \Delta z \right) \Delta x \Delta y - \tau_x \left( z \right) \Delta x \Delta y$$
+
+This gives us:
+
+$$\frac{\partial \vec{\tau}_x}{\partial z} \Delta x \Delta y \Delta z = \frac{m}{\rho_0} \frac{\partial \vec{\tau}_x}{\partial z}$$
+
+Since we are dealing with $F$ that acts on a unit mass,
+
+$$F = \frac{1}{\rho_0} \frac{\partial \vec{\tau}_x}{\partial z}$$
+
+In the textbook, it says:
+
 $$F = \frac{\vec{\tau} \left( z + \delta z \right) - \vec{\tau} \left( z \right)}{\rho_0 \delta z} \approx \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{3}$$
 
 The approximation sign comes from Forward Euler Difference Scheme. What does this term tell us? Vertical wind stress gradient affects the total momentum.
