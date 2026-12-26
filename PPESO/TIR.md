@@ -26,7 +26,8 @@ Nearly any object on Earth has emission. What's emission? It says an object emit
 
 $$\epsilon(\lambda) = \frac{S'(\lambda)}{S(\lambda)}$$
 
-Then why do we need to consider this emissivity? The property that we want to know is kinetic temperature of an object. But what we are actually measuring is radient temperature. What we can measure with thermometer is kinetic temperature. But we are trying to use a radiometer at the top of the atm.
+#### Radiative Temperature vs. Kinetic Temperature
+Then why do we need to consider this emissivity? The property that we want to know is kinetic temperature of an object. But what we are actually measuring with a sensor is radiant temperature. Kinetic temperature is what we can measure with the thermometer. But we are trying to estimate kinetic temperature with radiative temperature and emissivity of the object.
 
 $$\sigma T_{rad}^4 = \epsilon \sigma T_{kin}^4$$
 
