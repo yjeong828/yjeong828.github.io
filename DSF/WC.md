@@ -18,7 +18,7 @@ In a boundary layer in the ocean, the term $F$ is considered the wind stress. Le
 
 If we take an infinitesimal block in a water column that is under the influence of wind stress (i.e. boundary layer), we can express those net wind stress that applies to the single water block.
 
-$$\tau_x \left(  z + \Delta z \right) \Delta x \Delta y - \tau_z \left( z \right) \Delta x \Delta y$$
+$$\tau_x \left(  z + \Delta z \right) \Delta x \Delta y - \tau_x \left( z \right) \Delta x \Delta y$$
 
 Since $\tau_x \left(  z + \Delta z \right) = \tau_x \left( z \right) + \frac{\partial \tau_x}{\partial z} \Delta z$ by Forward Euler Difference Scheme,
 
@@ -26,11 +26,11 @@ $$\left( \tau_x \left( z \right) + \frac{\partial \tau_x}{\partial z} \Delta z \
 
 This gives us:
 
-$$\frac{\partial \vec{\tau}_x}{\partial z} \Delta x \Delta y \Delta z = \frac{m}{\rho_0} \frac{\partial \vec{\tau}_x}{\partial z}$$
+$$\frac{\partial \tau_x}{\partial z} \Delta x \Delta y \Delta z = \frac{m}{\rho_0} \frac{\partial \tau_x}{\partial z}$$
 
 Since we are dealing with $F$ that acts on a unit mass,
 
-$$F = \frac{1}{\rho_0} \frac{\partial \vec{\tau}_x}{\partial z}$$
+$$F = \frac{1}{\rho_0} \frac{\partial \tau_x}{\partial z}$$
 
 In the textbook, it says:
 
