@@ -21,6 +21,19 @@ $$S = \sigma T^4 \tag{2}$$
 
 , where $\sigma$: Stefan-Boltzmann constant $\left( =5.67 \times 10^{-8} W m^{-2} K^{-4} \right)$
 
+#### Wien's Displacement Law
+The wavelength of maximum emittance can be obtained by differentiating $S(\lambda)$ and solving for the maximum, which gives us:
+
+$$\lambda_m = \frac{a}{T}$$
+
+, where a: 2898 $\mu m K$. Knowing this wavelength of the maximum emittance informs us where we should look at. 
+
+The emittance at this wavelength $\lambda_m$ is given by:
+
+$$S(\lambda_m) = b T^5$$
+
+, where b: $1.29 \times 10^{-5} W m^{-3} K^{-5}$. When the temperature of an object increases, the wavelength of maximum emittance decreases. 
+
 #### Emissivity
 Nearly any object on Earth has emission. What's emission? It says an object emits heat by absorbed radiation. Then what's emissivity? Well, if it absorbs all radiation and make them become a part of their body, this is when the blackbody concept comes along. However, no object on Earth is blackbody, which means they absorb a certain wavelength of radiation and reflect the others. This also indicates one object could act like a blackbody at a certain spectrum. So comparing radient emittance of an object to a blackbody gives us the emissivity. How much can it emit radiance compared to a blackbody? Can it do as much as a blackbody? then it means emissivity is 1.
 
