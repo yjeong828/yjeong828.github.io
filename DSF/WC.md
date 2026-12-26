@@ -54,6 +54,6 @@ $$\vec{M}_{EK} = \frac{\vec{\tau} \times \widehat z}{\rho_0 f}$$
 
 This is so unintuitive. Wind blows a certain direction, but water underneath goes to the right? I know it is a fluid problem that has a very large scale so it is under a strong influence of Earth's rotation. But not easy to really comprehend physically what's going on.
 
-![ATM_OCN_BL](./ATM_OCN_BL.jpg)
+![ATM_OCN_BL](./ATM_OCN_BL.png)
 
 The way we can think of this $F$ is an obstacle that makes Coriolis F. less influential in the atmosphere. When a flow occur by PGF, Coriolis F. tries to divert the flow to the right $\left( f > 0 \right)$. But because of friction, the flow doesn't really divert perpendicular but more or less 45 degree to the right from the original direction. That's interesting but still don't really get it. It sounds like somebody just made that up.
