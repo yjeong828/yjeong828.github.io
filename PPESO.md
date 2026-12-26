@@ -19,13 +19,15 @@ For remote sensing, we are mostly interested in reflectance. Looking at the wave
 
 Somethings we measure emission, which is heat that is emitted from an object. This is not measuring reflectance, but rather it is emitting its own energy back out after it has absorbed energy from the Sun.
 
+### How does an object absorb, transmit, and reflect electromagnetic radiation?
+![MolecularVibration](./assets/images/MolecularVibration.png)
+
+
+
 ### What is a Sensor?
 Sensors are equivalent of cameras on board remote sensing systems. Sensors measure radiation at a specific range of the spectrum. A sensor might measure the amount of green reflected and the other sensor might measure the amount of blue reflected. So it is analogous to cameras but limited to taking a picture in a certain wavelength range along that electromagnetic spectrum. So each wavelength is detected with one of these sensors, which is called a band. So an individual sensor may have the ability to take these image in different bands, i.e. taking a red image, a green image, and a blue image. So we are basically measuring how much reflectance there is, how much the objects that we are taking a picture of are reflecting energy in that part of the spectrum.
 
 So sensors convert that incoming reflectance into a digital number. Usually we code it between 0 to 255. 0 means it is just black, all there is just absorption in the part of the spectrum, 255 is white, the highest radiance, which means there is a lot of reflectance.
-
-### How does an object absorb or reflect radient energy?
-
 
 ### 1. Visible and Near Infrared
 [Link to another page](./PPESO/VNIR.html).
