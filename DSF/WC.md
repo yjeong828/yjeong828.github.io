@@ -10,52 +10,50 @@ If we assume a steady state and a fluid problem that has very low $R_o$ number a
 
 $$ 0 = - \frac{1}{\rho} \nabla P -f \widehat z \times \vec{u} + F \tag{2}$$
 
-So what is F? It is actually frictional force. The way we can think of it is an obstacle that makes Coriolis F. less influential. When a flow occur by PGF, Coriolis F. tries to divert the flow to the right $\left( f > 0 \right)$. But because of friction, the flow doesn't really divert perpendicular but more or less 45 degree to the right from the original direction. That's interesting but still don't really get it. It sounds like somebody just made that up. 
-
-In a boundary layer in the ocean, the term $F$ is considered the wind stress. Let's just try to express them in a mathematical form.
+So what is F? It is actually frictional force. In a boundary layer in the ocean, the term $F$ is considered the wind stress. Let's just try to express them in a mathematical form.
 
 ![WindStress](./WindStress.jpg)
 
 If we take an infinitesimal block in a water column that is under the influence of wind stress (i.e. boundary layer), we can express those net wind stress that applies to the single water block.
 
-$$\tau_x \left(  z + \Delta z \right) \Delta x \Delta y - \tau_x \left( z \right) \Delta x \Delta y$$
+$$\tau_x \left(  z + \Delta z \right) \Delta x \Delta y - \tau_x \left( z \right) \Delta x \Delta y \tag{3}$$
 
-Since $\tau_x \left(  z + \Delta z \right) = \tau_x \left( z \right) + \frac{\partial \tau_x}{\partial z} \Delta z$ by Forward Euler Difference Scheme,
+Since $\tau_x \left(  z + \Delta z \right) = \tau_x \left( z \right) + \frac{\partial \tau_x}{\partial z} \Delta z$ by Forward Euler Difference Scheme, we can approximate Eq. (3) as:
 
-$$\left( \tau_x \left( z \right) + \frac{\partial \tau_x}{\partial z} \Delta z \right) \Delta x \Delta y - \tau_x \left( z \right) \Delta x \Delta y$$
+$$\left( \tau_x \left( z \right) + \frac{\partial \tau_x}{\partial z} \Delta z \right) \Delta x \Delta y - \tau_x \left( z \right) \Delta x \Delta y \tag{4}$$
 
 This gives us:
 
-$$\frac{\partial \tau_x}{\partial z} \Delta x \Delta y \Delta z = \frac{m}{\rho_0} \frac{\partial \tau_x}{\partial z}$$
+$$\frac{\partial \tau_x}{\partial z} \Delta x \Delta y \Delta z = \frac{m}{\rho_0} \frac{\partial \tau_x}{\partial z} \tag{5}$$
 
 Since we are dealing with $F$ that acts on a unit mass,
 
-$$F = \frac{1}{\rho_0} \frac{\partial \tau_x}{\partial z}$$
+$$F \approx \frac{1}{\rho_0} \frac{\partial \tau_x}{\partial z} \tag{6}$$
 
-In the textbook, it says:
+What does this term tell us? Vertical wind stress gradient affects the total momentum. 
 
-$$F = \frac{\vec{\tau} \left( z + \delta z \right) - \vec{\tau} \left( z \right)}{\rho_0 \delta z} \approx \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{3}$$
-
-What does this term tell us? Vertical wind stress gradient affects the total momentum.
-
-If we decompose our velocity vector into two groups in a boundary layer, which is geostrophic and ageostrophic flows, it goes like:
+If we decompose our velocity vector into two groups (note that this only applies in the boundary layer), which is geostrophic and ageostrophic flows, it goes like:
 
 $$\vec{u} = \vec{u}_g + \vec{u}_{ag} \tag{4}$$
 
-If we plug this into the momentum equation,
+If we plug this into Eq. (2),
 
-$$\frac{1}{\rho_0} \Delta P + f \widehat z \times \vec{u}_g + f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \tau_x}{\partial z}$$
+$$\frac{1}{\rho_0} \Delta P + f \widehat z \times \vec{u}_g + f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{5}$$
 
-Since $\frac{1}{\rho_0} \Delta P = - f \widehat z \times \vec{u}_g$,
+Since $\frac{1}{\rho_0} \Delta P = - f \widehat z \times \vec{u}_g$, we can rewrite Eq. (5):
 
-$$f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \tau}{\partial z}\tag{5}$$
+$$f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{6}$$
 
-$$\widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0 f} \frac{\partial \tau}{\partial z}$$
+Rearrange this to isolate $\vec{u}_{ag}:$
 
-$$\vec{u}_{ag} = \frac{1}{\rho_0 f} \frac{\partial \tau \times \widehat z}{\partial z}$$
+$$\vec{u}_{ag} = \frac{1}{\rho_0 f} \frac{\partial \vec{\tau} \times \widehat z}{\partial z} \tag{7}$$
 
 We try to focus more on the net mass transport of a flow in Ekman layer. So integrating both sides throughout the whole Ekman layer gives us:
 
-$$\vec{M}_{EK} = \frac{\tau \times \widehat z}{\rho_0 f}$$
+$$\vec{M}_{EK} = \frac{\vec{\tau} \times \widehat z}{\rho_0 f}$$
 
 This is so unintuitive. Wind blows a certain direction, but water underneath goes to the right? I know it is a fluid problem that has a very large scale so it is under a strong influence of Earth's rotation. But not easy to really comprehend physically what's going on.
+
+![ATM_OCN_BL](./ATM_OCN_BL.jpg)
+
+The way we can think of this $F$ is an obstacle that makes Coriolis F. less influential in the atmosphere. When a flow occur by PGF, Coriolis F. tries to divert the flow to the right $\left( f > 0 \right)$. But because of friction, the flow doesn't really divert perpendicular but more or less 45 degree to the right from the original direction. That's interesting but still don't really get it. It sounds like somebody just made that up.
