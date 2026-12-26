@@ -34,23 +34,23 @@ What does this term tell us? Vertical wind stress gradient affects the total mom
 
 If we decompose our velocity vector into two groups (note that this only applies in the boundary layer), which is geostrophic and ageostrophic flows, it goes like:
 
-$$\vec{u} = \vec{u}_g + \vec{u}_{ag} \tag{4}$$
+$$\vec{u} = \vec{u}_g + \vec{u}_{ag} \tag{7}$$
 
 If we plug this into Eq. (2),
 
-$$\frac{1}{\rho_0} \Delta P + f \widehat z \times \vec{u}_g + f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{5}$$
+$$\frac{1}{\rho_0} \Delta P + f \widehat z \times \vec{u}_g + f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{8}$$
 
-Since $\frac{1}{\rho_0} \Delta P = - f \widehat z \times \vec{u}_g$, we can rewrite Eq. (5):
+Since $\frac{1}{\rho_0} \Delta P = - f \widehat z \times \vec{u}_g$, we can rewrite Eq. (8):
 
-$$f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{6}$$
+$$f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{9}$$
 
 Rearrange this to isolate $\vec{u}_{ag}:$
 
-$$\vec{u}_{ag} = \frac{1}{\rho_0 f} \frac{\partial \vec{\tau} \times \widehat z}{\partial z} \tag{7}$$
+$$\vec{u}_{ag} = \frac{1}{\rho_0 f} \frac{\partial \vec{\tau} \times \widehat z}{\partial z} \tag{10}$$
 
 We try to focus more on the net mass transport of a flow in Ekman layer. So integrating both sides throughout the whole Ekman layer gives us:
 
-$$\vec{M}_{EK} = \frac{\vec{\tau} \times \widehat z}{\rho_0 f}$$
+$$\vec{M}_{EK} = \frac{\vec{\tau} \times \widehat z}{\rho_0 f} \tag{11}$$
 
 This is so unintuitive. Wind blows a certain direction, but water underneath goes to the right? I know it is a fluid problem that has a very large scale so it is under a strong influence of Earth's rotation. But not easy to really comprehend physically what's going on.
 
