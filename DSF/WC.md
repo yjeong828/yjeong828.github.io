@@ -36,22 +36,26 @@ In the textbook, it says:
 
 $$F = \frac{\vec{\tau} \left( z + \delta z \right) - \vec{\tau} \left( z \right)}{\rho_0 \delta z} \approx \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{3}$$
 
-The approximation sign comes from Forward Euler Difference Scheme. What does this term tell us? Vertical wind stress gradient affects the total momentum.
+What does this term tell us? Vertical wind stress gradient affects the total momentum.
 
-If we decompose our velocity vector into two groups, which is geostrophic and ageostrophic flows, it goes like:
+If we decompose our velocity vector into two groups in a boundary layer, which is geostrophic and ageostrophic flows, it goes like:
 
 $$\vec{u} = \vec{u}_g + \vec{u}_{ag} \tag{4}$$
 
-We can express $F$ with $\vec{u}_{ag}$:
+If we plug this into the momentum equation,
 
-$$F = f \widehat z \times \vec{u}_{ag} \tag{5}$$
+$$\frac{1}{\rho_0} \Delta P + f \widehat z \times \vec{u}_g + f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \tau_x}{\partial z}$$
 
-So the ageostrophic component is expressed by:
+Since $\frac{1}{\rho_0} \Delta P = - f \widehat z \times \vec{u}_g$,
 
-$$f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \vec{\tau}}{\partial z} \tag{6}$$ 
+$$f \widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0} \frac{\partial \tau}{\partial z}\tag{5}$$
+
+$$\widehat z \times \vec{u}_{ag} = \frac{1}{\rho_0 f} \frac{\partial \tau}{\partial z}$$
+
+$$\vec{u}_{ag} = \frac{1}{\rho_0 f} \frac{\partial \tau \times \widehat z}{\partial z}$$
 
 We try to focus more on the net mass transport of a flow in Ekman layer. So integrating both sides throughout the whole Ekman layer gives us:
 
+$$\vec{M}_{EK} = \frac{\tau \times \widehat z}{\rho_0 f}$$
 
-
-
+This is so unintuitive. Wind blows a certain direction, but water underneath goes to the right? I know it is a fluid problem that has a very large scale so it is under a strong influence of Earth's rotation. But not easy to really comprehend physically what's going on.
