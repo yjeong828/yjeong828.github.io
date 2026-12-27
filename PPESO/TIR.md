@@ -62,7 +62,7 @@ It quantifies a material's resistance to change its temperature.
 
 $$P = \sqrt{k \rho c}$$
 
-, where P: thermal inertia $\left[ some \right]$
+, where P: thermal inertia $\left[ J m^{-2} K^{-1} s^{- 1/2} \right]$, k: thermal conductivity $\left[ W m^{-1} K^{-1} \right]$, $\rho$: density of the material $\left[ kg m^{-3} \right]$, c: specific heat capacity per unit mass $\left[ J kg^{-1} K^{-1} \right]$
 
 ### What causes uncertainties?
 Atmosphere isn't transparent to heat. Whatever we measure with a radiometer always has some kind of disturbance. The main factor is gas molecules. They have some preferred wavelengths to absorb emitted energy from the surface and the temperature of an object we can measure with sensors is typically lower than it actually is because of that.
