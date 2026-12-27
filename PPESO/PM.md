@@ -3,4 +3,4 @@ At this point, one question is popping up into my head: Why do we even need diff
 
 In this section, we are going to be looking at much longer wavelengths, which is microwave. Some materials like to emit their energy in this spectrum? Yes!
 
-
+![PM_Spectrum](./PM_Spectrum.png)
