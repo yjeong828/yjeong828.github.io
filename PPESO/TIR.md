@@ -57,7 +57,12 @@ $$\rho + \tau = 1 \tag{7}$$
 
 So if an object has high reflectivity, it has to have low emissivity.
 
-### What causes uncertainties in measuring with a thermal radiometer at TOA?
+### Thermal Inertia
+It quantifies a material's resistance to change its temperature.
+
+$$P = \sqrt{k \rho c}$$
+
+### What causes uncertainties?
 Atmosphere isn't transparent to heat. Whatever we measure with a radiometer always has some kind of disturbance. The main factor is gas molecules. They have some preferred wavelengths to absorb emitted energy from the surface and the temperature of an object we can measure with sensors is typically lower than it actually is because of that.
 
 Viewing angle can also be a major contribution to uncertainty since emitted energy has to travel through thicker atmosphere, which makes them more likely to be absorbed by those gas molecules.
