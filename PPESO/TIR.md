@@ -37,19 +37,19 @@ $$S(\lambda_m) = b T^5 \tag{4}$$
 #### Emissivity
 Nearly any object on Earth has emission. What's emission? It says an object emits heat by absorbed radiation. Then what's emissivity? Well, if it absorbs all radiation and make them become a part of their body, this is when the blackbody concept comes along. However, no object on Earth is blackbody, which means they absorb a certain wavelength of radiation and reflect the others. This also indicates one object could act like a blackbody at a certain spectrum. So comparing radient emittance of an object to a blackbody gives us the emissivity. How much can it emit radiance compared to a blackbody? Can it do as much as a blackbody? then it means emissivity is 1.
 
-$$\epsilon(\lambda) = \frac{S'(\lambda)}{S(\lambda)} \tag{4}$$
+$$\epsilon(\lambda) = \frac{S'(\lambda)}{S(\lambda)} \tag{5}$$
 
 , where $S'(\lambda)$: target object's emittance and $S(\lambda)$: blackbody emittance
 
 #### Radiative Temperature vs. Kinetic Temperature
 Then why do we need to consider this emissivity? The property that we want to know is kinetic temperature of an object. But what we are actually measuring with a sensor is radiant temperature. Kinetic temperature is what we can measure with the thermometer. But we are trying to estimate kinetic temperature with radiative temperature and emissivity of the object.
 
-$$\sigma T_{rad}^4 = \epsilon \sigma T_{kin}^4 \tag{5}$$
+$$\sigma T_{rad}^4 = \epsilon \sigma T_{kin}^4 \tag{6}$$
 
 #### Kirchhoff's Law
 It is actually taking about conservation of energy. Incident radient energy consists of reflectance and emittance.
 
-$$\rho + \tau = 1 \tag{6}$$
+$$\rho + \tau = 1 \tag{7}$$
 
 , where $\rho$: reflectance, $\tau$: emittance
 
