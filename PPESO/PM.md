@@ -4,3 +4,11 @@ At this point, one question is popping up into my head: Why do we even need diff
 In this section, we are going to be looking at much longer wavelengths, which is microwave. Some materials like to emit their energy in this spectrum? Yes!
 
 ![PM_Spectrum](./PM_Specturm.png)
+
+We are now dealing with an electromagnetic wave that has 1 cm ~ 1 m in wavelength. Because of this, measuring properties using microwave radiometer is quite a bummer because it has very low energy, low spatial resolution. However one good advantage is the atmosphere is essentially transparent to microwave, meaning that we don't have to think about atmospheric attenuation by gas molecules anymore! Since microwave radiometer doesn't get affected by clouds or weather conditions, it can measure literally anytime. The only things that can affect the signal would be: 
+
+- Ice Clouds: Almost no effect between 3 ~ 30 GHz
+- Water Clouds: Significant effect above 15 GHz
+- Heavy Rain: Some effect above 10 GHz
+
+Microwave is also really good at penetrating through a medium deep enough since larger wavelengths gives deeper penetration depth. What's the benefit on this? (Textbook: it provides information about the dielectric properties and roughness of the surface layer.)
