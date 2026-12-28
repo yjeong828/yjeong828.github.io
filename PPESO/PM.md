@@ -37,9 +37,11 @@ Very important concept. We have already seen two different types of temperature:
 As shown above, spectral radiance is a function of radiative temperature according to Rayleigh-Jeans approximation. We can divide it into two different cases:
 
 - $\epsilon = 1$
+
 $$L_{\lambda, P} = \frac{2kT_b}{\lambda^2}$$
 
 - $\epsilon < 1$
+
 $$L_{\lambda, P} = \epsilon \left( \lambda \right) \frac{2kT}{\lambda^2}$$
 
 If two radiances are the same, we can write:
