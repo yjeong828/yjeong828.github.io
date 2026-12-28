@@ -13,6 +13,10 @@ We are now dealing with an electromagnetic wave that has 1 cm ~ 1 m in wavelengt
 
 Microwave is also really good at penetrating through a medium deep enough since larger wavelengths gives deeper penetration depth. What's the benefit on this? It provides information about the dielectric properties and roughness of the surface layer. We will find out about it more!
 
+### Frequency and Bands
+For some reason, experts who study microwave remote sensing use frequency (GHz) instead of wavelength.
+![PM_Bands](./PM_Bands.png)
+
 ### Plank's Law
 Here it comes back again. What does it tell you? At this temperature and at this a range of wavelengths, you will get this much radiance.
 
@@ -22,7 +26,7 @@ But with very long wave length $\left( \frac{hc}{\lambda k T} \ll 1 \right)$, we
 
 $$L_{\lambda, P} \approx \frac{2kT}{\lambda^2}$$
 
-This is valid when spectral radiance curve at blackbody temperature linearly decreases with increasing wavelength. 
+This is valid when spectral radiance curve at blackbody temperature linearly decreases with increasing wavelength. Now we got a much easier function to calculate emittance!
 
 ![PM_Rayleigh](./PM_Rayleigh.png)
 
