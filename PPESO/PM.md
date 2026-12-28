@@ -48,7 +48,8 @@ If two radiances are the same, we can write:
 
 $$T_b = \epsilon \left( \lambda \right) T$$
 
-
+### Dielectric Constant
+Very Important Concept. What is it?
 
 
 
