@@ -4,7 +4,7 @@ We have been exploring how different terms in momentum equations are balanced ea
 ## Ageostrophic Flow
 Let's bring the momentum equation back here.
 
-$$\frac{D \vec{u}}{Dt} = - \frac{1}{\rho} \nabla P + \nu \nabla^2 \vec{u} -f \widehat z \times \vec{u} + F \tag{1}$$
+$$\frac{D \vec{u}}{Dt} = - \frac{1}{\rho} \nabla P + \nu \nabla^2 \vec{u} -f \widehat z \times \vec{u} + F \quad \tag{1}$$
 
 If we assume a steady state and a fluid problem that has very low $R_o$ number and ignore a negligible term, we end up with:
 
