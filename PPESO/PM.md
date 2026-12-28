@@ -15,7 +15,8 @@ Microwave is also really good at penetrating through a medium deep enough since 
 
 ### Frequency and Bands
 For some reason, experts who study microwave remote sensing use frequency (GHz) instead of wavelength.
-![PM_Bands](./PM_Bands.png)
+
+![PM_bands](./PM_bands.png)
 
 ### Plank's Law
 Here it comes back again. What does it tell you? At this temperature and at this a range of wavelengths, you will get this much radiance.
