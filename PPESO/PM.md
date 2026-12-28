@@ -31,5 +31,22 @@ This is valid when spectral radiance curve at blackbody temperature linearly dec
 
 ![PM_Rayleigh](./PM_Rayleigh.png)
 
+### Brightness Temperature
+Very important concept. We have already seen two different types of temperature: Radiative temperature and Kinetic temperature. Now we introduce a new (kind of?) type of temperature, which is Brightness Temperature. The concept of it seems really similar to radiative temperature and I don't really understand what the difference between them.
+
+As shown above, spectral radiance is a function of radiative temperature according to Rayleigh-Jeans approximation. We can divide it into two different cases:
+
+- $\epsilon = 1$
+$$L_{\lambda, P} = \frac{2kT_b}{\lambda^2}$$
+
+- $\epsilon < 1$
+$$L_{\lambda, P} = \epsilon \left( \lambda \right) \frac{2kT}{\lambda^2}$$
+
+If two radiances are the same, we can write:
+
+$$T_b = \epsilon \left( \lambda \right) T$$
+
+
+
 
 
