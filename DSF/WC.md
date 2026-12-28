@@ -57,3 +57,19 @@ This is so unintuitive. Wind blows a certain direction, but water underneath goe
 ![ATM_OCN_BL](./ATM_OCN_BL.png)
 
 The way we can think of this $F$ is an obstacle that makes Coriolis F. less influential in the atmosphere. When a flow occur by PGF, Coriolis F. tries to divert the flow to the right $\left( f > 0 \right)$. But because of friction, the flow doesn't really divert perpendicular but more or less 45 degree to the right from the original direction. That's interesting but still don't really get it. It sounds like somebody just made that up.
+
+## Vertical Ekman Velocity
+We have seen that wind stress drives ageostrophic flow (Ekman transport) "to the right" at the boundary layer of the ocean. But something has to fill up the water displacement due to conservation of mass. It could be water right next to the place, but what if wind stress acts on both side with different directions? Where do we make up the divergence or convergence of flow? Well, the answer is vertical flow movement. Let's express these in a mathematical form.
+
+According to the mass conservation law,
+
+$$\frac{\partial \rho}{\partial t} + \nabla \cdot \rho \vec{u} = 0$$
+
+
+
+
+
+
+
+
+
