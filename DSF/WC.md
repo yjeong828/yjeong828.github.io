@@ -101,7 +101,7 @@ So we are here. What does this equation tell us? Well, the curl of wind stress (
 
 ![Curl](./Curl.jpg)
 
-
+We have seen the positive curl cases a lot in real life (ex. tropical cyclones or extra-tropical cyclones). We can expect there would be Ekman suction and colder sea surface temperature in the center of them. 
 
 
 
