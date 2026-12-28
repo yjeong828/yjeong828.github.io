@@ -59,13 +59,45 @@ This is so unintuitive. Wind blows a certain direction, but water underneath goe
 The way we can think of this $F$ is an obstacle that makes Coriolis F. less influential in the atmosphere. When a flow occur by PGF, Coriolis F. tries to divert the flow to the right $\left( f > 0 \right)$. But because of friction, the flow doesn't really divert perpendicular but more or less 45 degree to the right from the original direction. That's interesting but still don't really get it. It sounds like somebody just made that up.
 
 ## Vertical Ekman Velocity
-We have seen that wind stress drives ageostrophic flow (Ekman transport) "to the right" at the boundary layer of the ocean. But something has to fill up the water displacement due to conservation of mass. It could be water right next to the place, but what if wind stress acts on both side with different directions? Where do we make up the divergence or convergence of flow? Well, the answer is vertical flow movement. Let's express these in a mathematical form.
+We have seen that wind stress drives ageostrophic flow (Ekman transport) "to the right" at the boundary layer of the ocean. But something has to fill up the water displacement due to conservation of mass. It could be water right next to the place, but what if wind stress acts on both side with different directions? Where do we make up the divergence or convergence of flow? Well, the answer is vertical flow movement. Okay, but how fast? What are some of the things that determine the vertical velocity? Let's express these in a mathematical form.
+
+PAUSE: Why do we even try to identify this vertical velocity? Is it that important? I always thought the ocean is so stratified that it is really hard to mix them up. Is Ekman pumping that strong enough to break this strong stratification? If so, why is it important throughout the whole ocean? Does it change sea surface temperature? Sea surface salinity? Oxygen content? Large-scale thermohaline circulation? Hmm..
 
 According to the mass conservation law,
 
 $$\frac{\partial \rho}{\partial t} + \nabla \cdot \rho \vec{u} = 0$$
 
+Since water is nearly incompressible,
 
+$$\nabla \cdot \vec{u} = 0$$
+
+Decomposing the velocity vector like Eq. (7) and plugging it in the continuity equation gives us:
+
+$$\nabla \cdot \vec{u}_{g} + \nabla \cdot \vec{u}_{ag} = 0$$
+
+Let's assume that geostrophic flow is non-divergent. Then this gives us:
+
+$$\nabla \cdot \vec{u}_{ag} = 0$$
+
+This makes so much sense and intuitive. Let's break the divergence into horizontal and vertical components.
+
+$$\nabla_h \cdot \vec{u}_{ag} + \frac{\partial w}{\partial z} = 0$$
+
+Remember that this $w$ is ageostrophic vertical velocity. Integrating both terms over the whole Ekman layer gives us:
+
+$$int_{z}^{0} \frac{\partial w}{\partial z} dz = - \nabla_h \cdot int_{z}^{0} \vec{u}_{ag} dz$$
+
+$$\left[ w \right]_{z}^{0} = - \nabla_h \cdot \frac{\vec{\tau} \times \widehat z}{\rho_0 f}$$
+
+Since $w(0) = 0$,
+
+$$w_{EK} = \frac{1}{\rho_0 f} \widehat z \cdot \nabla \times \vec{\tau}$$
+
+Here $w_{EK} = w(z)$. 
+
+$$w_{EK} = \frac{1}{\rho_0 f} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
+
+So we are here. What does this equation tell us? Well, horizontal wind stress gradient determines vertical Ekman pumping/suction velocity.
 
 
 
