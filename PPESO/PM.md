@@ -11,4 +11,20 @@ We are now dealing with an electromagnetic wave that has 1 cm ~ 1 m in wavelengt
 - Water Clouds: Significant effect above 15 GHz
 - Heavy Rain: Some effect above 10 GHz
 
-Microwave is also really good at penetrating through a medium deep enough since larger wavelengths gives deeper penetration depth. What's the benefit on this? (Textbook: it provides information about the dielectric properties and roughness of the surface layer.)
+Microwave is also really good at penetrating through a medium deep enough since larger wavelengths gives deeper penetration depth. What's the benefit on this? It provides information about the dielectric properties and roughness of the surface layer. We will find out about it more!
+
+### Plank's Law
+Here it comes back again. What does it tell you? At this temperature and at this a range of wavelengths, you will get this much radiance.
+
+$$L_{\lambda, P} = \frac{2hc^2}{\lambda^5 \left( exp^{\frac{hc}{\lambda k T}} - 1 \right)}$$
+
+But with very long wave length $\left( \frac{hc}{\lambda k T} \ll 1 \right)$, we can use the Rayleigh-Jeans approximation:
+
+$$L_{\lambda, P} \approx \frac{2kT}{\lambda^2}$$
+
+This is valid when spectral radiance curve at blackbody temperature linearly decreases with increasing wavelength. 
+
+![PM_Spectrum](./PM_Specturm.png)
+
+
+
