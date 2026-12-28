@@ -85,7 +85,7 @@ $$\nabla_h \cdot \vec{u}_{ag} + \frac{\partial w}{\partial z} = 0$$
 
 Remember that this $w$ is ageostrophic vertical velocity. Integrating both terms over the whole Ekman layer gives us:
 
-$$int_{z}^{0} \frac{\partial w}{\partial z} dz = - \nabla_h \cdot int_{z}^{0} \vec{u}_{ag} dz$$
+$$\int_{z}^{0} \frac{\partial w}{\partial z} dz = - \nabla_h \cdot \int_{z}^{0} \vec{u}_{ag} dz$$
 
 $$\left[ w \right]_{z}^{0} = - \nabla_h \cdot \frac{\vec{\tau} \times \widehat z}{\rho_0 f}$$
 
