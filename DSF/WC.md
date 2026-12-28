@@ -97,7 +97,7 @@ Here $w_{EK} = w(z)$.
 
 $$w_{EK} = \frac{1}{\rho_0 f} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
-So we are here. What does this equation tell us? Well, horizontal wind stress gradient determines vertical Ekman pumping/suction velocity.
+So we are here. What does this equation tell us? Well, the curl of wind stress (i.e. how rotational it is) determines vertical Ekman pumping/suction velocity.
 
 
 
