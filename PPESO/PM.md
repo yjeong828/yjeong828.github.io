@@ -24,7 +24,7 @@ $$L_{\lambda, P} \approx \frac{2kT}{\lambda^2}$$
 
 This is valid when spectral radiance curve at blackbody temperature linearly decreases with increasing wavelength. 
 
-![PM_Spectrum](./PM_Specturm.png)
+![PM_Rayleigh](./PM_Rayleigh.png)
 
 
 
