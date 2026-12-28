@@ -5,9 +5,9 @@ In this section, we are going to be looking at much longer wavelengths, which is
 
 ![PM_Spectrum](./PM_Specturm.png)
 
-We are now dealing with an electromagnetic wave that has 1 cm ~ 1 m in wavelength. Because of this, measuring properties using microwave radiometer is quite a bummer because it has very low energy, low spatial resolution. However one good advantage is the atmosphere is essentially transparent to microwave, meaning that we don't have to think about atmospheric attenuation by gas molecules anymore! Since microwave radiometer doesn't get affected by clouds or weather conditions, it can measure literally anytime. The only things that can affect the signal would be: 
+We are now dealing with an electromagnetic wave that has 1 cm ~ 1 m in wavelength. Because of this longer wavelengths, measuring properties using microwave radiometer is quite a bummer because it has very low energy, low spatial resolution. However one good advantage is the atmosphere is essentially transparent to microwave, meaning that we don't have to think about atmospheric attenuation by gas molecules anymore! Since microwave radiometer doesn't really get affected by clouds or weather conditions, it can measure literally anytime. The only things that can affect the signal would be: 
 
-- Ice Clouds: Almost no effect between 3 ~ 30 GHz
+- Ice Clouds: Very little effect between 3 ~ 30 GHz
 - Water Clouds: Significant effect above 15 GHz
 - Heavy Rain: Some effect above 10 GHz
 
