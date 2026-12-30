@@ -57,7 +57,7 @@ This is an electrical property of the molecule that is related to its dipolar co
 
 ![PM_Dielectric](./PM_Dielectric.png)
 
-When we see dielectric constants of natural materials, such as rock, soil, vegetation, they have very low dielectric constant. Liquid water has very high dielectric constant in the microwave region and it pretty much dominates others. For these reasons, radar is so sensitive to dielectric constant. We can look at the amount of water at it changes within a medium, for example soil moisture or vegetation water content. So radar receives reflected microwave from ab object and infers water content or the state of water.
+When we see dielectric constants of natural materials, such as rock, soil, vegetation, they have very low dielectric constant. Liquid water has very high dielectric constant in the microwave region and it pretty much dominates others. For these reasons, radar is so sensitive to dielectric constant. We can look at the amount of water at it changes within a medium, for example soil moisture or vegetation water content. So radar receives reflected microwave from an object and infers water content or the state of water.
 
 We can also look at the state change of water as it changes from frozen to thawed conditions. We can see that dielectric constant is a function of frequency and ice has very low dielectric constant because molecules are frozen in a lattice and cannot oscillate freely. Once it transitions to liquid state, you get the very high dielectric constant.
 
