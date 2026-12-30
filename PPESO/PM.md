@@ -94,3 +94,11 @@ $$R_{HH} = \frac{\cos\theta_i - \sqrt{\epsilon - \sin^2\theta_i}}{\cos\theta_i +
 $$\rho_{VV} = R_{VV} R_{VV}^* = |R_{VV}|^2$$
 
 $$\rho_{HH} = R_{HH} R_{HH}^* = |R_{HH}|^2$$
+
+#### Emissivity
+Based on Kirchoff's Law,
+
+$$\epsilon_V (\theta_i) = 1 - \rho_{VV} (\theta_i)$$
+
+$$\epsilon_H (\theta_i) = 1 - \rho_{HH} (\theta_i)$$
+
