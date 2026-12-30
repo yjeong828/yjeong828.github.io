@@ -102,3 +102,5 @@ $$\epsilon_V (\theta_i) = 1 - \rho_{VV} (\theta_i)$$
 
 $$\epsilon_H (\theta_i) = 1 - \rho_{HH} (\theta_i)$$
 
+Notice that dielectric constant is a function of wavelength, so the emissivity is also a function of wavelength. Therefore, brightness temperature is also a function of wavelength (+ also incident angle). 
+
