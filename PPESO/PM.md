@@ -48,12 +48,14 @@ If two radiances are the same, we can write:
 
 $$T_b = \epsilon \left( \lambda \right) T$$
 
-### Relative Electric Permittivity
+### Relative Electric Permittivity (Dielectric Constant)
 In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we use relative electric permittivity (dielectric constant). So what is it? 
 
 $$\epsilon_r (\omega) = \epsilon'(\omega) - j \epsilon''(\omega)$$
 
-This is an electrical property of the molecule that is related to its dipolar construction. High dielectric constant prevents a microwave signal to penetrate through the medium and reflect the incident microwave with high intensity. Dielectric constant consists of the real part $\epsilon'$ and the imaginary part $\epsilon''$. Why does it end up with like this? The real part is associated with a material's ability to polarize the background electric field, while the imaginary part is often called the dielectric loss factor and related to heat loss.
+Dielectric constant is an electrical property of the molecule that is related to its dipolar construction. Dielectric constant consists of the real part $\epsilon'$ and the imaginary part $\epsilon''$. Why does it end up with like this? The real part is associated with a material's ability to polarize according to the background electric field, while the imaginary part is often called the dielectric loss factor and related to heat loss.
+
+High dielectric constant prevents a microwave signal to penetrate through the medium and reflect the incident microwave with high intensity. High dielectric constant also increases the refraction index, which means it changes the propagation direction of a microwave as it goes through a medium, by decreasing the speed of light.
 
 ![PM_Dielectric](./PM_Dielectric.png)
 
@@ -61,7 +63,9 @@ When we see dielectric constants of natural materials, such as rock, soil, veget
 
 We can also look at the state change of water as it changes from frozen to thawed conditions. We can see that dielectric constant is a function of frequency and ice has very low dielectric constant because molecules are frozen in a lattice and cannot oscillate freely. Once it transitions to liquid state, you get the very high dielectric constant.
 
+#### Loss tangent
 
+$$tan \delta = \frac{\epsilon''}{\epsilon'}$$
 
 
 
