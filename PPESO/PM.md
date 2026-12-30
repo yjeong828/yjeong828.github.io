@@ -53,13 +53,13 @@ In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we
 
 $$\epsilon_r (\omega) = \epsilon'(\omega) - j \epsilon''(\omega)$$
 
-This is an electrical property of the molecule that is related to its dipolar construction. 
+This is an electrical property of the molecule that is related to its dipolar construction. Dielectric constant consists of the real part (\epsilon ') and the imaginary part (\epsilon ''). Why does it end up with like this? The real part is associated with a material's ability to polarize the background electric field, while the imaginary part is related to heat loss.
 
 ![PM_Dielectric](./PM_Dielectric.png)
 
-When we see dielectric constants of natural materials, such as rock, soil, vegetation, they have very low dielectric constant. Liquid water has very high dielectric constant in the microwave region and it pretty much dominates others. For these reasons, radar is so sensitive to dielectric constant. We can look at the amount of water at it changes within a medium and look at soil moisture or vegetation water content. We can also look at the state change of water as it changes from frozen to thawed conditions. 
+When we see dielectric constants of natural materials, such as rock, soil, vegetation, they have very low dielectric constant. Liquid water has very high dielectric constant in the microwave region and it pretty much dominates others. For these reasons, radar is so sensitive to dielectric constant. We can look at the amount of water at it changes within a medium, for example soil moisture or vegetation water content. So radar receives reflected microwave from ab object and infers water content or the state of water.
 
-We can see that dielectric constant is a function of frequency and ice has very low dielectric constant because molecules are frozen in a lattice and cannot oscillate freely. Once it transitions to liquid state, you get the very high dielectric constant.
+We can also look at the state change of water as it changes from frozen to thawed conditions. We can see that dielectric constant is a function of frequency and ice has very low dielectric constant because molecules are frozen in a lattice and cannot oscillate freely. Once it transitions to liquid state, you get the very high dielectric constant.
 
 
 
