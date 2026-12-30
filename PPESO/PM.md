@@ -67,6 +67,8 @@ We can also look at the state change of water as it changes from frozen to thawe
 
 $$tan \delta = \frac{\epsilon''}{\epsilon'}$$
 
+#### Penetration depth
 
+$$\delta_p \approx \frac{c \sqrt{\epsilon'}}{2\pi f \epsilon''}$$
 
 
