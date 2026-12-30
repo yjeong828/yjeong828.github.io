@@ -91,8 +91,6 @@ $$R_{HH} = \frac{\cos\theta_i - \sqrt{\epsilon - \sin^2\theta_i}}{\cos\theta_i +
 
 #### Reflectivity
 
-$$\rho_{VV} &= R_{VV} R_{VV}^* \\
-            &= |R_{VV}|^2$$
+$$\rho_{VV} = R_{VV} R_{VV}^* = |R_{VV}|^2$$
 
-$$\rho_{HH} &= R_{HH} R_{HH}^* \\
-            &= |R_{HH}|^2$$
+$$\rho_{HH} = R_{HH} R_{HH}^* = |R_{HH}|^2$$
