@@ -49,11 +49,15 @@ If two radiances are the same, we can write:
 $$T_b = \epsilon \left( \lambda \right) T$$
 
 ### Relative Electric Permittivity (Dielectric Constant)
-In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we use relative electric permittivity (dielectric constant). So what is it? 
+In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we use relative electric permittivity (dielectric constant). So what is it? Dielectric constant is an electrical property of the molecule that is related to its dipolar construction.
 
 $$\epsilon_r (\omega) = \epsilon'(\omega) - j \epsilon''(\omega)$$
 
-Dielectric constant is an electrical property of the molecule that is related to its dipolar construction. Dielectric constant consists of the real part $\epsilon'$ and the imaginary part $\epsilon''$. Why does it end up with like this? The real part is associated with a material's ability to polarize according to the background electric field, while the imaginary part is often called the dielectric loss factor and related to heat loss.
+Dielectric constant consists of the real part $\epsilon'$ and the imaginary part $\epsilon''$. Why does it end up with like this? The real part is associated with a material's ability to polarize according to the background electric field, while the imaginary part is often called the dielectric loss factor and related to heat loss. This dielectric loss factor can be described like this:
+
+$$\epsilon'' = \frac{\sigma}{2 \pi f \epsilon_0}$$
+
+, where $\sigma$: conductivity $\left[ S\ m^{-1} \right]$ and f: frequency $\left[ Hz \right]$
 
 High dielectric constant prevents a microwave signal to penetrate through the medium and reflect the incident microwave with high intensity. High dielectric constant also increases the refraction index, which means it changes the propagation direction of a microwave as it goes through a medium, by decreasing the speed of light.
 
