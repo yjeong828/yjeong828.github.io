@@ -49,7 +49,11 @@ If two radiances are the same, we can write:
 $$T_b = \epsilon \left( \lambda \right) T$$
 
 ### Relative Electric Permittivity
-In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we use relative electric permittivity (dielectric constant). So what is it? This is an electrical property of the molecule that is related to its dipolar construction. 
+In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we use relative electric permittivity (dielectric constant). So what is it? 
+
+$$\epsilon_r (\omega) = \epsilon'(\omega) - j \epsilon''(\omega)$$
+
+This is an electrical property of the molecule that is related to its dipolar construction. 
 
 ![PM_Dielectric](./PM_Dielectric.png)
 
