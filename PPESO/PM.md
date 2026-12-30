@@ -53,7 +53,7 @@ In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we
 
 $$\epsilon_r (\omega) = \epsilon'(\omega) - j \epsilon''(\omega)$$
 
-This is an electrical property of the molecule that is related to its dipolar construction. High dielectric constant prevents a microwave signal to penetrate through the medium and reflect the incident microwave with high intensity. Dielectric constant consists of the real part $\left( \epsilon ' \right)$ and the imaginary part $\left( \epsilon '' \right)$. Why does it end up with like this? The real part is associated with a material's ability to polarize the background electric field, while the imaginary part is often called the dielectric loss factor and related to heat loss.
+This is an electrical property of the molecule that is related to its dipolar construction. High dielectric constant prevents a microwave signal to penetrate through the medium and reflect the incident microwave with high intensity. Dielectric constant consists of the real part $\epsilon'$ and the imaginary part $\epsilon''$. Why does it end up with like this? The real part is associated with a material's ability to polarize the background electric field, while the imaginary part is often called the dielectric loss factor and related to heat loss.
 
 ![PM_Dielectric](./PM_Dielectric.png)
 
