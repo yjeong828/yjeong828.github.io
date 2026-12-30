@@ -48,8 +48,8 @@ If two radiances are the same, we can write:
 
 $$T_b = \epsilon \left( \lambda \right) T$$
 
-### Dielectric Constant
-Very Important Concept. What is it?
+### Relative Electric Permittivity
+In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we use relative electric permittivity (dielectric constant). So what is it? If we have an electric field, a matter has an ability to resist that electric field (resistance $\rightarrow$ permittivity). 
 
 
 
