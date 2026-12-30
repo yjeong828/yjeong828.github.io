@@ -49,7 +49,7 @@ If two radiances are the same, we can write:
 $$T_b = \epsilon \left( \lambda \right) T$$
 
 ### Relative Electric Permittivity
-In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we use relative electric permittivity (dielectric constant). So what is it? If we have an electric field, a matter has an ability to resist that electric field (resistance $\rightarrow$ permittivity). 
+In VNIR, we use reflectance. In TIR, we use spectral emittance. In microwave, we use relative electric permittivity (dielectric constant). So what is it? If we have an electric field, a matter has an ability to resist that electric field (resistance $\rightarrow$ permittivity). The permittivity of free space would be the resistance offered by a vacuum. This is a constant value. Now we can compare other materials too. If we have other materials, their permittivity is based on their atomic or molecular structure. 
 
 
 
