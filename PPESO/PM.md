@@ -59,7 +59,7 @@ $$\epsilon'' = \frac{\sigma}{2 \pi f \epsilon_0}$$
 
 , where $\sigma$: conductivity $\left[ S\ m^{-1} \right]$ and f: frequency $\left[ Hz \right]$
 
-High dielectric constant prevents a microwave signal to penetrate through the medium and reflect the incident microwave with high intensity. High dielectric constant also increases the refraction index, which means it changes the propagation direction of a microwave as it goes through a medium, by decreasing the speed of light.
+High dielectric constant prevents a microwave signal to penetrate through the medium and reflect the incident microwave with high intensity. High dielectric constant also increases the refractive index $\left( n = \sqrt{\epsilon_r \mu_r} \right)$, which means it changes the propagation direction of a microwave as it goes through a medium, by decreasing the speed of light.
 
 ![PM_Dielectric](./PM_Dielectric.png)
 
