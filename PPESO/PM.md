@@ -83,6 +83,7 @@ $$\delta_p \approx \frac{c \sqrt{\epsilon'}}{2\pi f \epsilon''}$$
 
 #### Fresnel Coefficients
 
-$$R_{VV} &= \frac{\epsilon \cos\theta_i - \sqrt{\epsilon - \sin^2\theta_i}}{\epsilon \cos\theta_i + \sqrt{\epsilon - \sin^2\theta_i}} \\
-    R_{HH} &= \frac{\cos\theta_i - \sqrt{\epsilon - \sin^2\theta_i}}{\cos\theta_i + \sqrt{\epsilon - \sin^2\theta_i}}$$
+$$R_{VV} = \frac{\epsilon \cos\theta_i - \sqrt{\epsilon - \sin^2\theta_i}}{\epsilon \cos\theta_i + \sqrt{\epsilon - \sin^2\theta_i}}$$
+
+$$R_{HH} = \frac{\cos\theta_i - \sqrt{\epsilon - \sin^2\theta_i}}{\cos\theta_i + \sqrt{\epsilon - \sin^2\theta_i}}$$
 
