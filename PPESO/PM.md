@@ -87,3 +87,13 @@ $$R_{VV} = \frac{\epsilon \cos\theta_i - \sqrt{\epsilon - \sin^2\theta_i}}{\epsi
 
 $$R_{HH} = \frac{\cos\theta_i - \sqrt{\epsilon - \sin^2\theta_i}}{\cos\theta_i + \sqrt{\epsilon - \sin^2\theta_i}}$$
 
+, where R: reflection coefficient, $\epsilon$: complex dielectric constant, $\theta_i$: incident angle
+
+#### Reflectivity
+
+\begin{align*}
+  \rho_{VV} &= R_{VV} R_{VV}^* \\
+            &= |R_{VV}|^2 \\
+  \rho_{HH} &= R_{HH} R_{HH}^* \\
+            &= |R_{HH}|^2
+\end{align*}
