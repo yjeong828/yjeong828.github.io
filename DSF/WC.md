@@ -138,6 +138,8 @@ Since vertical velocity at the top and bottom boundary is zero,
 
 $$\beta V = \frac{1}{\rho_0} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right) \quad and \quad w_{EK} = \frac{1}{\rho_0 f} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
-, where V: depth-integrated meridional volume transport, $\beta = \frac{\partial f}{\partial y}$: latitudinal gradient of Coriolis force. For some reason, this looks very similar to the solution of vertical Ekman velocity.
+, where V: depth-integrated meridional volume transport, $\beta = \frac{\partial f}{\partial y}$: latitudinal gradient of Coriolis force. For some reason, this looks very similar to the solution of vertical Ekman velocity. Both expressions depends on the curl of wind stress. It turns out Ekman pumping/suction velocity have an effect on large-scale horizontal circulation.
+
+
 
 
