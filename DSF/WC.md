@@ -104,7 +104,13 @@ So we are here. What does this equation tell us? Well, the curl of wind stress (
 We have seen the positive curl cases a lot in real life (ex. tropical cyclones or extra-tropical cyclones). We can expect there would be Ekman suction and colder sea surface temperature in the center of them. 
 
 ## Sverdrup Balance
+We have looked at how wind stress affect horizontal volume transport and vertical velocity. Now it is time to examine how wind stress influence on the entire water column and derive analytical solution of their behavior.
 
+We are still going to assume a steady flow that has very low $R_o$ number. Then we rewrite the momentum equation as follows:
+
+$$\frac{1}{\rho} \frac{\partial p}{\partial x} - fv = \frac{1}{\rho} \frac{\partial \tau_x}{\partial z}$$
+
+$$\frac{1}{\rho} \frac{\partial p}{\partial y} + fu = \frac{1}{\rho} \frac{\partial \tau_y}{\partial z}$$
 
 
 
