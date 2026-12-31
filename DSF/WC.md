@@ -112,6 +112,11 @@ $$\frac{1}{\rho} \frac{\partial p}{\partial x} - fv = \frac{1}{\rho} \frac{\part
 
 $$\frac{1}{\rho} \frac{\partial p}{\partial y} + fu = \frac{1}{\rho} \frac{\partial \tau_y}{\partial z}$$
 
+One mathematical trick that people use to eliminate a term is cross-differentiation. This gives us:
+
+$$\frac{1}{\rho} \frac{\partial}{\partial y} \frac{\partial p}{\partial x} - \frac{\partial fv}{\partial y} = \frac{1}{\rho} \frac{\partial}{\partial y} \frac{\partial \tau_x}{\partial z}$$
+
+$$\frac{1}{\rho} \frac{\partial}{\partial x} \frac{\partial}{\partial x} \frac{\partial p}{\partial y} + \frac{\partial fu}{\partial x} = \frac{1}{\rho} \frac{\partial}{\partial x} \frac{\partial \tau_y}{\partial z}$$
 
 
 
