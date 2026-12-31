@@ -108,34 +108,34 @@ We have looked at how wind stress affect horizontal volume transport and vertica
 
 We are still going to assume a steady flow that has very low $R_o$ number. Then we rewrite the momentum equation as follows:
 
-$$\frac{1}{\rho} \frac{\partial p}{\partial x} - fv = \frac{1}{\rho} \frac{\partial \tau_x}{\partial z}$$
+$$\frac{1}{\rho_0} \frac{\partial p}{\partial x} - fv = \frac{1}{\rho_0} \frac{\partial \tau_x}{\partial z}$$
 
-$$\frac{1}{\rho} \frac{\partial p}{\partial y} + fu = \frac{1}{\rho} \frac{\partial \tau_y}{\partial z}$$
+$$\frac{1}{\rho_0} \frac{\partial p}{\partial y} + fu = \frac{1}{\rho_0} \frac{\partial \tau_y}{\partial z}$$
 
 One mathematical trick that people use to eliminate a term is cross-differentiation. This gives us:
 
-$$\frac{1}{\rho} \frac{\partial}{\partial y} \frac{\partial p}{\partial x} - \frac{\partial fv}{\partial y} = \frac{1}{\rho} \frac{\partial}{\partial y} \frac{\partial \tau_x}{\partial z}$$
+$$\frac{1}{\rho_0} \frac{\partial}{\partial y} \frac{\partial p}{\partial x} - \frac{\partial fv}{\partial y} = \frac{1}{\rho_0} \frac{\partial}{\partial y} \frac{\partial \tau_x}{\partial z}$$
 
-$$\frac{1}{\rho} \frac{\partial}{\partial x} \frac{\partial p}{\partial y} + \frac{\partial fu}{\partial x} = \frac{1}{\rho} \frac{\partial}{\partial x} \frac{\partial \tau_y}{\partial z}$$
+$$\frac{1}{\rho_0} \frac{\partial}{\partial x} \frac{\partial p}{\partial y} + \frac{\partial fu}{\partial x} = \frac{1}{\rho_0} \frac{\partial}{\partial x} \frac{\partial \tau_y}{\partial z}$$
 
 Subtraction those equations gives us:
 
-$$f \frac{\partial v}{\partial y} + v \frac{\partial f}{\partial y} + f \frac{\partial u}{\partial x} + u \frac{\partial f}{\partial x} = \frac{1}{\rho} \frac{\partial}{\partial z} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
+$$f \frac{\partial v}{\partial y} + v \frac{\partial f}{\partial y} + f \frac{\partial u}{\partial x} + u \frac{\partial f}{\partial x} = \frac{1}{\rho_0} \frac{\partial}{\partial z} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
 Since Coriolis F. is independent of longitude coordinate, we can rearrange this as follows:
 
-$$f \left( \frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} \right) + v \frac{\partial f}{\partial y} = \frac{1}{\rho} \frac{\partial}{\partial z} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
+$$f \left( \frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} \right) + v \frac{\partial f}{\partial y} = \frac{1}{\rho_0} \frac{\partial}{\partial z} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
 Based on the equation of continuity,
 
-$$ -f \frac{\partial w}{\partial z} + v \frac{\partial f}{\partial y} = \frac{1}{\rho} \frac{\partial}{\partial z} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
+$$ -f \frac{\partial w}{\partial z} + v \frac{\partial f}{\partial y} = \frac{1}{\rho_0} \frac{\partial}{\partial z} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
 Integration over the whole water column gives us:
 
-$$-f \left[ w \right]_D^h + V \frac{\partial f}{\partial y} = \frac{1}{\rho} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
+$$-f \left[ w \right]_D^h + V \frac{\partial f}{\partial y} = \frac{1}{\rho_0} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
 Since vertical velocity at the top and bottom boundary is zero (no slip condition),
 
-$$\beta V = \frac{1}{\rho} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
+$$\beta V = \frac{1}{\rho_0} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
 , where V: depth-integrated meridional volume transport, $\beta = \frac{\partial f}{\partial y}$: latitudinal gradient of Coriolis F.
