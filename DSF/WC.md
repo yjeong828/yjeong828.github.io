@@ -132,6 +132,10 @@ $$ -f \frac{\partial w}{\partial z} + v \frac{\partial f}{\partial y} = \frac{1}
 
 Integration over the whole water column gives us:
 
+$$-f \left[ w \right]_D^h + V \frac{\partial f}{\partial y} = \frac{1}{\rho} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
+Since vertical velocity at the top and bottom boundary is zero (no slip condition),
 
+$$\beta V = \frac{1}{\rho} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
+, where V: depth-integrated meridional volume transport, $\beta = \frac{\partial f}{\partial y}$: latitudinal gradient of Coriolis F.
