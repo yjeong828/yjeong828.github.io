@@ -116,7 +116,7 @@ One mathematical trick that people use to eliminate a term is cross-differentiat
 
 $$\frac{1}{\rho} \frac{\partial}{\partial y} \frac{\partial p}{\partial x} - \frac{\partial fv}{\partial y} = \frac{1}{\rho} \frac{\partial}{\partial y} \frac{\partial \tau_x}{\partial z}$$
 
-$$\frac{1}{\rho} \frac{\partial}{\partial x} \frac{\partial}{\partial x} \frac{\partial p}{\partial y} + \frac{\partial fu}{\partial x} = \frac{1}{\rho} \frac{\partial}{\partial x} \frac{\partial \tau_y}{\partial z}$$
+$$\frac{1}{\rho} \frac{\partial}{\partial x} \frac{\partial p}{\partial y} + \frac{\partial fu}{\partial x} = \frac{1}{\rho} \frac{\partial}{\partial x} \frac{\partial \tau_y}{\partial z}$$
 
 
 
