@@ -139,3 +139,7 @@ Since vertical velocity at the top and bottom boundary is zero (no slip conditio
 $$\beta V = \frac{1}{\rho_0} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
 , where V: depth-integrated meridional volume transport, $\beta = \frac{\partial f}{\partial y}$: latitudinal gradient of Coriolis F.
+
+For some reason, this looks very similar to the solution of vertical Ekman velocity:
+
+$$w_{EK} = \frac{1}{\rho_0 f} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
