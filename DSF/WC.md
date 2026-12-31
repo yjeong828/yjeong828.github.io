@@ -134,12 +134,10 @@ Integration over the whole water column gives us:
 
 $$-f \left[ w \right]_D^h + V \frac{\partial f}{\partial y} = \frac{1}{\rho_0} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
-Since vertical velocity at the top and bottom boundary is zero (no slip condition),
+Since vertical velocity at the top and bottom boundary is zero,
 
-$$\beta V = \frac{1}{\rho_0} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
+$$\beta V = \frac{1}{\rho_0} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right) \quad and \quad w_{EK} = \frac{1}{\rho_0 f} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
-, where V: depth-integrated meridional volume transport, $\beta = \frac{\partial f}{\partial y}$: latitudinal gradient of Coriolis F.
+, where V: depth-integrated meridional volume transport, $\beta = \frac{\partial f}{\partial y}$: latitudinal gradient of Coriolis force. For some reason, this looks very similar to the solution of vertical Ekman velocity.
 
-For some reason, this looks very similar to the solution of vertical Ekman velocity:
 
-$$w_{EK} = \frac{1}{\rho_0 f} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
