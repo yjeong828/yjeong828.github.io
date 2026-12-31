@@ -120,7 +120,9 @@ $$\frac{1}{\rho} \frac{\partial}{\partial x} \frac{\partial p}{\partial y} + \fr
 
 Subtraction those equations gives us:
 
-$$f \frac{\partial v}{\partial y} + v \frac{\partial f}{\partial y} + f \frac{\partial u}{\partial y} + u \frac{\partial f}{\partial y} = \frac{1}{\rho} \frac{\partial}{\partial z} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
+$$f \frac{\partial v}{\partial y} + v \frac{\partial f}{\partial y} + f \frac{\partial u}{\partial x} + u \frac{\partial f}{\partial x} = \frac{1}{\rho} \frac{\partial}{\partial z} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
+Since Coriolis F. is independent of longitude coordinate, we can rearrange this as follows:
 
+$$f \left( \frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} right) + v \frac{\partial f}{\partial y} = \frac{1}{\rho} \frac{\partial}{\partial z} \left( \frac{\partial \tau_y}{\partial x} - \frac{\partial \tau_x}{\partial y} \right)$$
 
