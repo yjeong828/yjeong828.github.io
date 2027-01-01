@@ -18,4 +18,4 @@ $$S_r = \frac{S_i \cdot \sigma}{4 \pi r^2}$$
 
 For imaging radars (SAR), RCS would typically depend on the size of the resolution cell. So we use the Normalized Radar Cross Section $\sigma_0$. 
 
-$$NRCS = $\sigma_0$ = \frac{RCS}{Area} \left[ m^2/m^2 \right]$$
+$$NRCS = \sigma_0 = \frac{RCS}{Area} \left[ m^2/m^2 \right]$$
