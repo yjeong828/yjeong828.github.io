@@ -11,7 +11,9 @@ It is the relative direction to that electric field vector points relative to th
 ## Speckle
 Because of the coherent nature of radar, we would see scintillation in the image. This is what we call Speckle and it happens because constructive and destructive interference with the neighboring points of the scene we are looking at.
 
-## Radar Cross Section ($sigma$)
+## Radar Cross Section (RCS)
+The intensity of the reflected signal on a target is determined by what we call Radar Cross Section. Given an incoming energy flux $S_i$, the intensity of the reflected signal at a distance r is given by:
 
+$$S_r = \frac{S_i \cdot \sigma}{4 \pi r^2}$$
 
 
