@@ -5,7 +5,13 @@ We are now looking at microwave radiation but with an active radiometer, which m
 
 ![AM_bands](./AM_bands.png)
 
+## Polarization
+It is the relative direction to that electric field vector points relative to the wave propagation. Therefore, horizontally polarized energy has the electric field vector pointed basically horizontally to the surface. We can control polarization of the transmitted wave and the wave we are receiving. Horizontal and vertical polarized waves will interact with the medium and the scatterers in the scene in different ways depending on the orientation of the scatterers in the vegetation canopy or something.
 
+## Speckle
+Because of the coherent nature of radar, we would see scintillation in the image. This is what we call Speckle and it happens because constructive and destructive interference with the neighboring points of the scene we are looking at.
+
+## Radar Cross Section ($sigma$)
 
 
 
