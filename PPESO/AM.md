@@ -3,7 +3,7 @@ We are now looking at microwave radiation but with an active radiometer, which m
 
 ![PM_Spectrum](./PM_Specturm.png)
 
-
+![AM_bands](./AM_bands.png)
 
 
 
